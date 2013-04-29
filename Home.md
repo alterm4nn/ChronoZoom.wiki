@@ -1,1 +1,1 @@
-Welcome to the ChronoZoom wiki!
+Please visit [http://join.chronozoomproject.org](http://join.chronozoomproject.org) for more information.
