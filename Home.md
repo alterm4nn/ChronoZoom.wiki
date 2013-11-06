@@ -9,7 +9,9 @@ in support of an existing or future feature that the community would like to see
 To make a Pebble, you need to put together information in a bug her on Github that will allow a first time developer to dig right in. You can assume generally available documentation on getting started with Visual Studio and ChronoZoom.
 
 ## Please include the following information in the bug:
-Title: "Pebble: Here is the name of my new Pebble"
+Title:
+    "Pebble: Here is the name of my new Pebble"
+
 Description: 
 * Describe the purpose and desired outcome of implementing this Pebble
 * Reference the ChronoZoom feature(s) which this Pebble supports or extends
