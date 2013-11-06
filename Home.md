@@ -6,7 +6,7 @@ Also visit [http://join.chronozoomproject.org](http://join.chronozoomproject.org
 A ChronoZoom Developer Pebble or ‘Pebble’, is a well formed description of an enhancement to ChronoZoom
 in support of an existing or future feature that the community would like to see.
 
-To make a Pebble, you need to put together information in a bug her on Github that will allow a first time developer to dig right in. You can assume generally available documentation on getting started with Visual Studio and ChronoZoom.
+To make a Pebble, you need to put together information in a bug here on Github that will allow a first time developer to dig right in. You can assume generally available documentation on getting started with Visual Studio and ChronoZoom.
 
 ## Please include the following information in the bug:
 Title:
