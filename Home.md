@@ -14,7 +14,7 @@ To 'move' a pebble, a developer will get the ChronoZoom code, implement the chan
 **Title:**
     "Pebble: Here is the name of my new Pebble"
 
-**Description: **
+**Description:**
 * Describe the purpose and desired outcome of implementing this Pebble
 * Reference the ChronoZoom feature(s) which this Pebble supports or extends
 * Describing any applicable design patterns, necessary resources or suggested approach (mini spec)
