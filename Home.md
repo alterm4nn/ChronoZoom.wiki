@@ -18,7 +18,6 @@ Description:
 * Describing any applicable design patterns, necessary resources or suggested approach (mini spec)
 
 ## The process for Pebbles are as follows:
-1. Before a Pebble is approved and labeled, it is reviewed by respected peers in the ChronoZoom developer community. There would essentially be comments on the “Pebble-Prop” marked bug that suggests improvements,
-1. Or comments to the effect of go for it!
+1. Before a Pebble is approved and labeled, it is reviewed by respected peers in the ChronoZoom developer community. There would essentially be comments on the “Pebble-Prop” marked bug that suggests improvements, or comments to the effect of "go for it!"
 1. Once a Pebble is approved, it awards one Pebble of credit to the author who must be a Github contributor
 1. Once a Pebble has been ‘moved’ after an integrated pull request, it awards one Pebble of credit to the implementer.
