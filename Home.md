@@ -8,6 +8,8 @@ in support of an existing or future feature that the community would like to see
 
 To make a Pebble, you need to put together information in a [new bug](https://github.com/alterm4nn/ChronoZoom/issues/new) here on Github that will allow a first time developer to dig right in. You can assume generally available documentation on getting started with Visual Studio and ChronoZoom.
 
+To 'move' a pebble, a developer will get the ChronoZoom code, implement the change, test it and submit a pull request.
+
 ## Please include the following information in the bug:
 Title:
     "Pebble: Here is the name of my new Pebble"
