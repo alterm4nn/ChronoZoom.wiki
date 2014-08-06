@@ -1,6 +1,6 @@
 Also visit [http://join.chronozoomproject.org](http://join.chronozoomproject.org) for project information.
 
-***
+****
 
 # Developer "Pebbles":
 A ChronoZoom Developer Pebble is a well formed description of an enhancement to ChronoZoom
