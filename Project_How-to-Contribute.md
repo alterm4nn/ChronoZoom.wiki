@@ -2,7 +2,7 @@
 The ChronoZoom community welcomes your contributions! There are plenty of ideas, big and small, to try and implement. From bug fixes and new features, to curriculum and documentation, opportunities abound for this multifaceted project.
 
 ## Developers
-We encourage developers to fork the ChronoZoom codebase, play with it, and suggest code improvements by creating pull requests.
+We encourage developers to fork the [ChronoZoom codebase](https://github.com/alterm4nn/ChronoZoom/), play with it, and suggest code improvements by creating pull requests.
 
 * You can follow ChronoZoom's bugs and activity [here](https://github.com/alterm4nn/ChronoZoom/issues).
 * Work items and goals are managed on Trello [here](https://trello.com/chronozoom).
