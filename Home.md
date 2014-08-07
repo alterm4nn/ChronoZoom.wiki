@@ -1,4 +1,4 @@
-![](images/CZ_logo.png)
+![](images/ChronoZoom-Logos-Join21.png)
 
 Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
 
