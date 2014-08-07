@@ -5,29 +5,29 @@ Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
 ## Contents
 ----------
 ### Project
-(About ChronoZoom)[Project_About-ChronoZoom]
-(How to Contribute)[Project_How-to-Contribute]
-(About ChronoZoom Documentation)[Project_About-Documentation]
-(ChronoZoom Glossary)[Project_ChronoZoom-Glossary]
+[About ChronoZoom](Project_About-ChronoZoom)
+[How to Contribute](Project_How-to-Contribute)
+[About ChronoZoom Documentation](Project_About-Documentation)
+[ChronoZoom Glossary](Project_ChronoZoom-Glossary)
 
 ### User
-(ChronoZoom User Guide)[User_ChronoZoom-User-Guide]
-(ChronoZoom Authoring Guide)[User_ChronoZoom-Authoring-Guide]
-(ChronoZoom Operations Guide)[User_ChronoZoom-Operations-Guide]
-(Getting Started with Media Pickers)[User_Getting-Started-with-Media-Pickers]
+[ChronoZoom User Guide](User_ChronoZoom-User-Guide)
+[ChronoZoom Authoring Guide](User_ChronoZoom-Authoring-Guide)
+[ChronoZoom Operations Guide](User_ChronoZoom-Operations-Guide)
+[Getting Started with Media Pickers](User_Getting-Started-with-Media-Pickers)
 
 ### Dev
-(ChronoZoom Developer Guide)[Dev_ChronoZoom-Developer-Guide]
-(ChronoZoom Architecture)[Dev_ChronoZoom-Architecture]
-(Bug Resolution Workflow)[Dev_Bug-Resolution-Workflow]
-(Code Review)[Dev_Code-Review]
-(About Developer Pebbles)[Dev_About-Developer-Pebbles]
-(ChronoZoom REST API Reference)[ChronoZoom_REST-API]
-(Learning to use GitHub)[Dev_Learning-to-use-GitHub]
+[ChronoZoom Developer Guide](Dev_ChronoZoom-Developer-Guide)
+[ChronoZoom Architecture](Dev_ChronoZoom-Architecture)
+[Bug Resolution Workflow](Dev_Bug-Resolution-Workflow)
+[Code Review](Dev_Code-Review)
+[About Developer Pebbles](Dev_About-Developer-Pebbles)
+[ChronoZoom REST API Reference](ChronoZoom_REST-API)
+[Learning to use GitHub](Dev_Learning-to-use-GitHub)
 
 ### Test
-(Test Process)[Test_Process]
-(Test Strategy)[Test_Strategy]
-(Getting Started with BL Tests)[Test_Getting-Started-with-BL-Tests]
-(Getting Started with UI Autotest)[Test_Getting-Started-with-UI-Autotest]
-(Getting Started with Unit Tests)[Test_Getting-Started-with-Unit-Tests]
+[Test Process](Test_Process)
+[Test Strategy](Test_Strategy)
+[Getting Started with BL Tests](Test_Getting-Started-with-BL-Tests)
+[Getting Started with UI Autotest](Test_Getting-Started-with-UI-Autotest)
+[Getting Started with Unit Tests](Test_Getting-Started-with-Unit-Tests)
