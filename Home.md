@@ -6,8 +6,8 @@ Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
 ----------
 
 ### Project
-- [About ChronoZoom](Project_About-ChronoZoom)
 - [How to Contribute](Project_How-to-Contribute)
+- [ChronoZoom Blog](http://chronozoom.tumblr.com/)
 - [About ChronoZoom Documentation](Project_About-Documentation)
 - [ChronoZoom Glossary](Project_ChronoZoom-Glossary)
 
@@ -24,6 +24,7 @@ Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
 - [Code Review](Dev_Code-Review)
 - [About Developer Pebbles](Dev_About-Developer-Pebbles)
 - [ChronoZoom REST API Reference](ChronoZoom_REST-API)
+- [ChronoZoom REST API Tool](https://github.com/alterm4nn/ChronoZoom/tree/master/Doc/tools)
 - [Learning to use GitHub](Dev_Learning-to-use-GitHub)
 
 ### Test
