@@ -1,6 +1,6 @@
 ![](https://github.com/alterm4nn/ChronoZoom/wiki/images/CZ_logo.png)
 
-Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
+<a href="http://www.chronozoom.com/" target="_blank">ChronoZoom</a> is an open source community project owned by the Outercurve Foundation and dedicated to visualizing the history of everything. ChronoZoom bridges the gap between the humanities and sciences using a notion of “Big History” to easily understand all this information. This project has been funded and supported by Microsoft Research Connections in collaboration with University California at Berkeley, Moscow State University and University of Washington Information School (iSchool), and The Center for Web and Data Science (WDS) departments.
 
 ## Contents
 ----------
