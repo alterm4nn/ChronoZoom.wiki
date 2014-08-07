@@ -4,6 +4,7 @@ Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
 
 ## Contents
 ----------
+
 ### Project
 - [About ChronoZoom](Project_About-ChronoZoom)
 - [How to Contribute](Project_How-to-Contribute)

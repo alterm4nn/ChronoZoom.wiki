@@ -16,7 +16,7 @@ Before you start, you will need to sign in using either a Windows Live&#8482;, G
 ## Research and Planning ##
 Doing a bit of research and planning will make creating content in ChronoZoom much more efficient. During this phase, you will get to spend some time learning about history! You might find it helpful to create a spreadsheet to track the items you want to cover. The following example spreadsheet shows a list of exhibits for a proposed timeline documenting the UFO phenomenon beginning in 1947 with the famous sighting that gave us the term "Flying Saucer". Each sheet represents the exhibits that are associated with a particular timeline or collection.
 
-[UFO_Phenomenon_Timeline_Priorities.xlsx](assets/Dev_ChronoZoom-Developer-Guide?raw=true)
+[UFO_Phenomenon_Timeline_Priorities.xlsx](https://github.com/alterm4nn/ChronoZoom/tree/master/Doc/working/Dev_ChronoZoom-Developer-Guide?raw=true)
 
 ## Create a Timeline ##
 A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
