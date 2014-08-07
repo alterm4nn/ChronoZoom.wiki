@@ -1,9 +1,10 @@
-![](../images/CZ_logo.png)
+![](https://github.com/alterm4nn/ChronoZoom/blob/master/Doc/images/CZ_logo.png)
 
 Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
 
 ## Contents
 ----------
+
 ### Project
 - [About ChronoZoom](Project_About-ChronoZoom)
 - [How to Contribute](Project_How-to-Contribute)
