@@ -1,4 +1,4 @@
-![](https://github.com/alterm4nn/ChronoZoom/blob/master/Doc/images/CZ_logo.png)
+![](images/CZ_logo.png)
 
 Welcome to the ChronoZoom wiki, the home of ChronoZoom documentation.
 
