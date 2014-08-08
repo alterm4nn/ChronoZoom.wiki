@@ -15,8 +15,8 @@
 ### Using ChronoZoom
 - [ChronoZoom User Guide](User_ChronoZoom-User-Guide)
 - [ChronoZoom Authoring Guide](User_ChronoZoom-Authoring-Guide)
-- [ChronoZoom Operations Guide](User_ChronoZoom-Operations-Guide)
 - [Getting Started with Media Pickers](User_Getting-Started-with-Media-Pickers)
+- [ChronoZoom Operations Guide](User_ChronoZoom-Operations-Guide)
 
 ### Developers
 - [ChronoZoom Developer Guide](Dev_ChronoZoom-Developer-Guide)
