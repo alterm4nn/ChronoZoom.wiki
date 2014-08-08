@@ -7,8 +7,8 @@
 
 ### Project
 - [How to Contribute](Project_How-to-Contribute)
-- [ChronoZoom Blog](http://chronozoom.tumblr.com/)
-- [Teacher Resources](http://chronozoom.tumblr.com/teach)
+- <a href="http://chronozoom.tumblr.com/" target="_blank">ChronoZoom Blog</a>
+- <a href="http://chronozoom.tumblr.com/teach" target="_blank">Teaching Resources</a>
 - [About ChronoZoom Documentation](Project_About-Documentation)
 - [ChronoZoom Glossary](Project_ChronoZoom-Glossary)
 
