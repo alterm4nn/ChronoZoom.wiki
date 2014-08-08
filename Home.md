@@ -5,20 +5,20 @@
 ## Contents
 ----------
 
-### Project
+### Project (General)
 - [How to Contribute](Project_How-to-Contribute)
 - <a href="http://chronozoom.tumblr.com/" target="_blank">ChronoZoom Blog</a>
 - <a href="http://chronozoom.tumblr.com/teach" target="_blank">Teaching Resources</a>
 - [About ChronoZoom Documentation](Project_About-Documentation)
 - [ChronoZoom Glossary](Project_ChronoZoom-Glossary)
 
-### User
+### Using ChronoZoom
 - [ChronoZoom User Guide](User_ChronoZoom-User-Guide)
 - [ChronoZoom Authoring Guide](User_ChronoZoom-Authoring-Guide)
 - [ChronoZoom Operations Guide](User_ChronoZoom-Operations-Guide)
 - [Getting Started with Media Pickers](User_Getting-Started-with-Media-Pickers)
 
-### Dev
+### Developers
 - [ChronoZoom Developer Guide](Dev_ChronoZoom-Developer-Guide)
 - [ChronoZoom Architecture](Dev_ChronoZoom-Architecture)
 - [Bug Resolution Workflow](Dev_Bug-Resolution-Workflow)
@@ -28,7 +28,7 @@
 - [ChronoZoom REST API Tool](https://github.com/alterm4nn/ChronoZoom/tree/master/Doc/tools)
 - [Learning to use GitHub](Dev_Learning-to-use-GitHub)
 
-### Test
+#### Testing ChronoZoom Code
 - [Test Process](Test_Process)
 - [Test Strategy](Test_Strategy)
 - [Getting Started with BL Tests](Test_Getting-Started-with-BL-Tests)
