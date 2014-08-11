@@ -23,9 +23,10 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 
 **To create a timeline**
 
-![Pencil icon](images/auth_guide_pencil-icon.png)
-
 1. Click the pencil icon to enter authoring mode. Enter your credentials and sign in if prompted.
+
+    ![Pencil icon](images/auth_guide_pencil-icon.png)
+
 2. Zoom in to the regime that is the most appropriate for the length of the timeline you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
 3. Click the **create timeline** button.
 4. Position your cursor near the point you would like the timeline to begin, then click and drag to create the timeline. 
