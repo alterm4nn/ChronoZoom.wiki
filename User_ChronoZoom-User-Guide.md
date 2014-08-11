@@ -56,7 +56,7 @@ By clicking on one of the Regime names, you can zoom to that Regime. ChronoZoom 
 
 <a id="timelines" />
 ## Timelines ##
-A timeline is a specified period of history within a Regime. Each timeline can be divided into additional sub-timelines. Different disciplines, such geology and history, categorize time in different unit and thus some Exhibits (collections of multimedia content tied to a specific historical event of interest) may show up in more than one sub-timeline.
+A timeline is a specified period of history within a Regime. Each timeline can be divided into additional sub-timelines. Different disciplines, such geology and history, categorize time in different units and thus some Exhibits (collections of multimedia content tied to a specific historical event of interest) may show up in more than one sub-timeline.
 
 ![](images/user_guide_timelines.png)
 
@@ -80,7 +80,7 @@ Exhibits are collections of multimedia content tied to a specific historical eve
 
 <a id="bibliography" />
 ## Bibliography ##
-A Bibliography is a list of sources for the information in the Exhibit. This is important to verify the accuracy of information and to provide Academic credit to the appropriate individuals. At the bottom of every Exhibit is a click to the Bibliography. Click the link to view the source materials.
+A bibliography is a list of sources for the information in the Exhibit. This is important to verify the accuracy of information and to provide academic credit to the appropriate individuals. At the bottom of every Exhibit is a click to the bibliography. Click the link to view the source materials.
 
 ![](images/user_guide_bibliography.png)
 
