@@ -34,7 +34,7 @@ The following diagram shows ChronoZoom's navigational controls.
 
 ![](images/user_guide_cz-1_labeled.png)
 
-<!-- We should definitely link to a PDF Quick Ref card. What is the latest version of that? -->
+Get the [ChronoZoom Quick Reference PDF](assets/CZ User Reference Guide.pdf).
 
 <a id="regimes" />
 ## Regimes ##
