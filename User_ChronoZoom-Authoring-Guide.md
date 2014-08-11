@@ -41,7 +41,7 @@ A timeline is a visual representation of a time period. Timelines can contain ot
     - Common Era (CE):The period after Julian Era 1
 
 7. Select an end time and a time unit. End times can be defined either as a year, a specific date, or infinite.
-8. Click **create timeline** to create the timeline.
+8. Click the **create timeline** button to create the timeline.
 
 ## Create an Exhibit ##
 An exhibit consists of a set of content items (artifacts), and is contained by either a timeline or a collection. Content items can be one of the following types:
@@ -61,12 +61,12 @@ An exhibit consists of a set of content items (artifacts), and is contained by e
 4. Click the **create exhibit** button, then click on the area where you would like to create the exhibit. The **Create Exhibit** dialog will appear.
 ![Create Exhibit dialog](images/auth_guide_create-exhibit.png)
 
-5. Click **create artifact** to associate a new content item with the exhibit. Each exhibit must have at least one artifact.
+5. Click the **create artifact** button to associate a new content item with the exhibit. Each exhibit must have at least one artifact.
 
     ![Create Artifact dialog](images/auth_guide_create-artifact.png)
 
-6. Click **create artifact** to add the content item. The exhibit will list the artifacts that have been created:
+6. Click the **create artifact** button to add the content item (the **Create new** dialog will appear). The exhibit will list the artifacts that have been created:
 
     ![Create Exhibit with artifacts](images/auth_guide_create-exhibit-2.png)
 
-7. Click **create exhibit** to create the exhibit.
+7. Click the **create exhibit** button to create the exhibit.
