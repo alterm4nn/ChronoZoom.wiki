@@ -61,9 +61,9 @@ An exhibit consists of a set of content items (artifacts), and is contained by e
 ![Create Exhibit dialog](images/auth_guide_create-exhibit.png)
 
 5. Click **create artifact** to associate a new content item with the exhibit. Each exhibit must have at least one artifact.
-![Create Artifact dialog](images/auth_guide_create-artifact.png)
+    ![Create Artifact dialog](images/auth_guide_create-artifact.png)
 
 6. Click **create artifact** to add the content item. The exhibit will list the artifacts that have been created:
-![Create Exhibit with artifacts](images/auth_guide_create-exhibit-2.png)
+    ![Create Exhibit with artifacts](images/auth_guide_create-exhibit-2.png)
 
 7. Click **create exhibit** to create the exhibit.
