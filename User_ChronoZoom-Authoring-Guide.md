@@ -50,14 +50,20 @@ An exhibit consists of a set of content items (artifacts), and is contained by e
 - Video
 
 **To create an exhibit**
+
 1. Click the pencil icon to enter authoring mode. Enter your credentials and sign in if prompted.
-![Pencil icon](images/auth_guide_pencil-icon.png)
+
+    ![Pencil icon](images/auth_guide_pencil-icon.png)
+
 2. Zoom in to the regime that is the most appropriate for the length of the exhibit you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
 3. Locate the timeline with which the exhibit should be associated.
 4. Click the **create exhibit** button, then click on the area where you would like to create the exhibit. The **Create Exhibit** dialog will appear.
 ![Create Exhibit dialog](images/auth_guide_create-exhibit.png)
+
 5. Click **create artifact** to associate a new content item with the exhibit. Each exhibit must have at least one artifact.
 ![Create Artifact dialog](images/auth_guide_create-artifact.png)
+
 6. Click **create artifact** to add the content item. The exhibit will list the artifacts that have been created:
 ![Create Exhibit with artifacts](images/auth_guide_create-exhibit-2.png)
+
 7. Click **create exhibit** to create the exhibit.
