@@ -22,6 +22,7 @@ Doing a bit of research and planning will make creating content in ChronoZoom mu
 A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
 
 **To create a timeline**
+
 1. Click the pencil icon to enter authoring mode. Enter your credentials and sign in if prompted.
 ![Pencil icon](images/auth_guide_pencil-icon.png)
 2. Zoom in to the regime that is the most appropriate for the length of the timeline you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
@@ -44,9 +45,6 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 8. Click **create timeline** to create the timeline.
 
 ## Create an Exhibit ##
-<<<<<<< HEAD
->>>>>>> 9d728ff... Added more screen captures; text updates.
-=======
 An exhibit consists of a set of content items (artifacts), and is contained by either a timeline or a collection. Content items can be one of the following types:
 - Image
 - PDF
@@ -65,4 +63,3 @@ An exhibit consists of a set of content items (artifacts), and is contained by e
 6. Click **create artifact** to add the content item. The exhibit will list the artifacts that have been created:
 ![Create Exhibit with artifacts](images/auth_guide_create-exhibit-2.png)
 7. Click **create exhibit** to create the exhibit.
->>>>>>> 334d5fe... this should be up to date now
