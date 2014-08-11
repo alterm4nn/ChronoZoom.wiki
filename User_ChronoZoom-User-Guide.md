@@ -34,7 +34,7 @@ The following diagram shows ChronoZoom's navigational controls.
 
 ![](images/user_guide_cz-1_labeled.png)
 
-Get the [ChronoZoom Quick Reference PDF](assets/CZ User Reference Guide.pdf).
+Get the [ChronoZoom Quick Reference PDF](assets/CZ_User_Reference_Guide.pdf).
 
 <a id="regimes" />
 ## Regimes ##
