@@ -28,11 +28,11 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 1. Within a collection, position your cursor near the point you would like the timeline to begin, then click and drag to create the timeline. The **Create Timeline** dialog appears.
 1. Enter a **Title**.
 1. Enter a **Start Time**, and **End Time**. Use the dropdown menus to select **Date** or **Year**. If **Year** is selected, select a [time unit](http://paleontology.wikia.com/wiki/Annum):
-- Giga-annum (Ga): one billion years
-- Mega-annum (Ma): one million years
-- Kilo-annum (Ka): one thousand years
-- Before Common Era (BCE): The period prior to Julian Era 1
-- Common Era (CE): The period after Julian Era 1
+    - Giga-annum (Ga): one billion years
+    - Mega-annum (Ma): one million years
+    - Kilo-annum (Ka): one thousand years
+    - Before Common Era (BCE): The period prior to Julian Era 1
+    - Common Era (CE): The period after Julian Era 1
 1. Click the **Create Timeline** button to create the timeline.
 
 ## Create an Exhibit ##
