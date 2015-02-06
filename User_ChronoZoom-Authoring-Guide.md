@@ -6,24 +6,51 @@ See also: [ChronoZoom User Guide](http://join.chronozoomproject.org/user-guide/ 
 ## Contents ##
 - [Get Started](#get-started)
 - [Research and Planning](#research-and-planning)
+- [Create a Collection](#create-a-collection)
 - [Create a Timeline](#create-a-timeline)
 - [Create an Exhibit](#create-an-exhibit)
 
-## Get Started ##
-Before you start, you will need to sign in using either a Windows Live&#8482;, Google, or Yahoo! user account. If you have not created a ChronoZoom account, you will be prompted to do so.
+## Sign In ##
+Before you start, you will need to sign in using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
+- [Microsoft](http://windows.microsoft.com/en-us/windows-live/sign-up-create-account-how)
+- [Google](https://accounts.google.com/SignUp)
+- [Yahoo](https://overview.mail.yahoo.com/)
+
 ![Login](images/auth_guide_sign-in.png)
+
+Once you have signed in, you will need to [create a collection](#create-a-collection) before you can do anything else.
 
 ## Research and Planning ##
 Doing a bit of research and planning will make creating content in ChronoZoom much more efficient. During this phase, you will get to spend some time learning about history! You might find it helpful to create a spreadsheet to track the items you want to cover. The following example spreadsheet shows a list of exhibits for a proposed timeline documenting the UFO phenomenon beginning in 1947 with the famous sighting that gave us the term "Flying Saucer". Each sheet represents the exhibits that are associated with a particular timeline or collection.
 
 [UFO_Phenomenon_Timeline_Priorities.xlsx](assets/UFO_Phenomenon_Timeline_Priorities.xlsx)
 
+## Create a Collection ##
+A collection contains a set of timelines, and will be the starting point for any content you create. Each collection can store an unlimited number of timelines. You can create multiple collections, or house all of your timelines and content in a single collection. When you sign in for the first time, you should see a blank collection similar to the following image.
+
+![](images/auth_guide_blank-collection.png)
+
+By default the collection contains one timeline with the same name as the collection.
+
+**To create a new collection**
+1. [Sign in](#sign-in) to ChronoZoom.
+1. Click **Create**, **Create Collection**
+1. Enter a unique name for your collection, then click **OK**.
+
+**To edit collection properties**
+1. Click the pencil icon in the lower left corner of the screen.
+1. Make your changes using the **Customize Collection** dialog.
+1. Click **Save Collection** when you are finished.
+
+![](images/auth_guide_customize-collection.png)
+
 ## Create a Timeline ##
 A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
 
 **To create a timeline**
 
-1. To begin authoring, you must first sign in (see instructions above).
+1. [Sign in](#sign-in) to ChronoZoom.
+1. Open a collection.
 1. Click **Create**, **Create Timeline**.
 1. Within a collection, position your cursor near the point you would like the timeline to begin, then click and drag to create the timeline. The **Create Timeline** dialog appears.
 1. Enter a **Title**.
