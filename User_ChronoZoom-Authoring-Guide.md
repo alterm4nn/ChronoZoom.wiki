@@ -23,25 +23,17 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 
 **To create a timeline**
 
-1. Click the pencil icon to enter authoring mode. Enter your credentials and sign in if prompted.
-
-    ![Pencil icon](images/auth_guide_pencil-icon.png)
-
-2. Zoom in to the regime that is the most appropriate for the length of the timeline you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
-3. Click the **create timeline** button.
-4. Position your cursor near the point you would like the timeline to begin, then click and drag to create the timeline. 
-    The **Create Timeline** dialog appears.
-![Create Timeline dialog](images/auth_guide_create-timeline.png)
-5. Enter a title in the **Title** field.
-6. Select a start time and a [time unit](http://paleontology.wikia.com/wiki/Annum). Start times can be defined either as a year, or as a specific date. Time units can be one of the following:
-    - Giga-annum (Ga): one billion years
-    - Mega-annum (Ma): one million years
-    - Kilo-annum (Ka): one thousand years
-    - Before Common Era (BCE): The period prior to Julian Era 1
-    - Common Era (CE):The period after Julian Era 1
-
-7. Select an end time and a time unit. End times can be defined either as a year, a specific date, or infinite.
-8. Click the **create timeline** button to create the timeline.
+1. To begin authoring, you must first sign in (see instructions above).
+1. Click **Create**, **Create Timeline**.
+1. Within a collection, position your cursor near the point you would like the timeline to begin, then click and drag to create the timeline. The **Create Timeline** dialog appears.
+1. Enter a **Title**.
+1. Enter a **Start Time**, and **End Time**. Use the dropdown menus to select **Date** or **Year**. If **Year** is selected, select a [time unit](http://paleontology.wikia.com/wiki/Annum):
+- Giga-annum (Ga): one billion years
+- Mega-annum (Ma): one million years
+- Kilo-annum (Ka): one thousand years
+- Before Common Era (BCE): The period prior to Julian Era 1
+- Common Era (CE): The period after Julian Era 1
+1. Click the **Create Timeline** button to create the timeline.
 
 ## Create an Exhibit ##
 An exhibit consists of a set of content items (artifacts), and is contained by either a timeline or a collection. Content items can be one of the following types:
