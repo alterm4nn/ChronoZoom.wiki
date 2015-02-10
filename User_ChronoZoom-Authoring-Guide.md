@@ -91,7 +91,7 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 1. Click the **Create Timeline** button to create the timeline.
 
 ## Create an Exhibit ##
-An exhibit consists of a set of content items (artifacts), and is contained by either a timeline or a collection. Content items can be one of the following types:
+An exhibit consists of a set of content items (artifacts), and is contained in a timeline within a collection. Content items can be one of the following types:
 - Image
 - PDF
 - Audio
@@ -99,21 +99,42 @@ An exhibit consists of a set of content items (artifacts), and is contained by e
 
 **To create an exhibit**
 
-1. Click the pencil icon to enter authoring mode. Enter your credentials and sign in if prompted.
+1. [Sign in](#sign-in) to ChronoZoom.
+1. Open a collection.
+1. Click **Create**, then **Create Exhibit**.
+1. Zoom in to the regime that is the most appropriate for the length of the exhibit you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
+1. Click the timeline to which the exhibit should be added. The **Create Exhibit** dialog will appear.
+    ![](images/auth_guide_create-exhibit.png)
+1. Enter a title for the exhibit.
+1. Specify a year or an exact date for the exhibit. Check **Circa/Approximate** if the exact date or year is unknown. The exhibit will have a dotted line to reflect this fact.
+1. Click **Create Artifact** to begin adding artifacts (see next section for more details).
+1. Click **Create Exhibit** to save the exhibit.
 
-    ![Pencil icon](images/auth_guide_pencil-icon.png)
+**To edit an exhibit**
+1. Navigate to the exhibit you want to edit.
+1. Click the pencil icon at the top of the exhibit. The **Edit Exhibit** dialog will appear.
+1. Make your changes.
+1. Click **Update Exhibit** to save your changes.
 
-2. Zoom in to the regime that is the most appropriate for the length of the exhibit you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
-3. Locate the timeline with which the exhibit should be associated.
-4. Click the **create exhibit** button, then click on the area where you would like to create the exhibit. The **Create Exhibit** dialog will appear.
-![Create Exhibit dialog](images/auth_guide_create-exhibit.png)
+## Add Artifacts to an Exhibit ##
+An artifact is a media item such as an image, video, PDF, or OneDrive document. Each exhibit or timeline you create can have one or more artifacts. Exhibits must contain at least one artifact.
 
-5. Click the **create artifact** button to associate a new content item with the exhibit  (the **Create new** dialog will appear). Each exhibit must have at least one artifact.
+**To add an artifact to an exhibit**
+1. Edit an existing exhibit, or follow the steps in [](#create-an-exhibit) to create a new exhibit.
+1. Click **Create Artifact** to create a new artifact. The **Create New** dialog will appear.
+    ![](images/auth_guide_create-artifact.png)
+1. Enter a title for the artifact.
+1. You can import an image or video from Bing, or your OneDrive account.
+1. Fill in applicable properties for the artifact:
+    - **URL of video or image:** The URL for the image or video. This field is automatically populated.
+    - **Media Source:** The source of the image or video (for example Wikipedia).
+    - **Media Type:** The type of media (Image, PDF, Video, OneDrive Image, OneDrive Document).
+    - **Attribution:** The name of the creator/author of the artifact. This field is automatically populated.
+    - **Description:** Text to describe the artifact. You can use Markdown to format the description text. Click **preview** to see how the text will appear. Click **help** for Markdown editing hints.
+1. Click **Create Artifact** to finish adding the artifact. The artifact will appear in the list of artifacts for the exhibit.
 
-    ![Create Artifact dialog](images/auth_guide_create-artifact.png)
-
-6. Click the **create artifact** button to add the content item. The exhibit will list the artifacts that have been created:
-
-    ![Create Exhibit with artifacts](images/auth_guide_create-exhibit-2.png)
-
-7. Click the **create exhibit** button to create the exhibit.
+**To edit an artifact**
+1. Navigate to the exhibit which contains the artifact you want to edit.
+1. Click the pencil icon in the lower right corner of the artifact.
+1. Make your changes.
+1. Click **Update Artifact** to save your changes.
