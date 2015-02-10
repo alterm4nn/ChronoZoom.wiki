@@ -35,7 +35,7 @@ By default the collection contains one timeline with the same name as the collec
 **To create a new collection**
 
 1. [Sign in](#sign-in) to ChronoZoom.
-1. Click **Create**, **Create Collection**
+1. Click **Create**, then **Create Collection**
 1. Enter a unique name for your collection, then click **OK**.
 
 **To edit collection properties**
@@ -47,6 +47,31 @@ By default the collection contains one timeline with the same name as the collec
 
 ![](images/auth_guide_customize-collection.png)
 
+### Collection Options ###
+- **Collection Name:** The name of the collection.
+- **Collection URL:** A shareable URL for the collection.
+- **Background Image:** The background image for the colleciton. You can use an image from Bing, or import an image from your OneDrive. Supported image formats are: .jpg, .jpeg, .png, .gif.
+- **Background Colors:** Set the background colors to use for timelines and exhibits.
+- **Collection Options**
+    - **Publish:** When checked, this setting makes the collection publicly searchable.
+    - **Allow Others to Edit:** When checked, this setting enables others to edit your collection with the same level of permissions that you have. When this option is checked the **Manage Editors** button will appear. Check **Default Collection** to prevent others from deleting the collection.
+
+### Manage Editors' List ###
+When editing is enabled on a collection (**Allow Others to Edit**), click **Manage Editors** to set which other ChronoZoom users have permission to edit the collection.
+
+**To Find and Add Users**
+
+1. Click the pencil icon for the collection to manage.
+1. In **Collection Options**, check **Allow Others to Edit**.
+1. Click the **Manage Editors** button. The **Manage Editors' List** dialog appears.
+    ![](images/auth_guide_manage-editors-list.png)
+1. Under **Find & Add Users** type a username into the field.
+1. Check the names for users that you want to add.
+1. Click **Add Selected to List** to add the users to the Editors' List.
+1. To remove a user from the Editors' List, click the "X" next to the name of the user you want to remove.
+1. Click **Keep Changes** to save your changes.
+
+
 ## Create a Timeline ##
 A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
 
@@ -54,7 +79,7 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 
 1. [Sign in](#sign-in) to ChronoZoom.
 1. Open a collection.
-1. Click **Create**, **Create Timeline**.
+1. Click **Create**, then **Create Timeline**.
 1. Within a collection, position your cursor near the point you would like the timeline to begin, then click and drag to create the timeline. The **Create Timeline** dialog appears.
 1. Enter a **Title**.
 1. Enter a **Start Time**, and **End Time**. Use the dropdown menus to select **Date** or **Year**. If **Year** is selected, select a [time unit](http://paleontology.wikia.com/wiki/Annum):
