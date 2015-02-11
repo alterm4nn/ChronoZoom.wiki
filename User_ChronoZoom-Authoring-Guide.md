@@ -4,12 +4,29 @@ This guide shows you all you need to know to make your own custom ChronoZoom tim
 See also: [ChronoZoom User Guide](http://join.chronozoomproject.org/user-guide/ "ChronoZoom User Guide")
 
 ## Contents ##
-- [Get Started](#get-started)
+- [Sign In](#sign-in)
 - [Research and Planning](#research-and-planning)
 - [Work with Collections](#work-with-collections)
+    - [To create a new collection](#to-create-a-new-collection)
+    - [To edit collection properties](#to-edit-collection-properties)
+    - [To manage editors for a collection](#to-manage-editors-for-a-collection)
 - [Work with Timelines](#work-with-timelines)
+    - [To create a timeline](#to-create-a-timeline)
+    - [To edit a timeline](#to-edit-a-timeline)
+    - [To delete a timeline](#to-delete-a-timeline)
 - [Work with Exhibits](#work-with-exhibits)
+    - [To create an exhibit](#to-create-an-exhibit)
+    - [To edit an exhibit](#to-edit-an-exhibit)
+    - [To add an artifact to an exhibit](#to-add-an-artifact-to-an-exhibit)
+    - [To edit an artifact](#to-edit-an-artifact)
+    - [To delete an artifact](#to-delete-an-artifact)
 - [Work with Tours](#work-with-tours)
+    - [To create a tour](#to-create-a-tour)
+    - [To view a tour](#to-view-a-tour)
+    - [To edit a tour](#to-edit-a-tour)
+    - [To get a link for a tour](#to-get-a-link-for-a-tour)
+    - [To share a tour on Twitter](#to-share-a-tour-on-twitter)
+    - [To delete a tour](#to-delete-a-tour)
 
 ## Sign In ##
 Before you start, you will need to sign in using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
@@ -33,34 +50,30 @@ A collection contains a set of timelines and other content, and will be the star
 
 By default the collection contains one timeline with the same name as the collection. You can edit the properties of both the collection and the timeline by clicking the pencil icon for each.
 
-**To create a new collection**
+### To create a new collection ###
 
 1. [Sign in](#sign-in) to ChronoZoom.
 1. Click **Create**, then **Create Collection**
 1. Enter a unique name for your collection, then click **OK**.
 
-**To edit collection properties**
+### To edit collection properties ###
 
 1. From **My Collections**, open the collection you would like to edit.
-1. Click the pencil icon in the lower left corner of the screen.
-1. Make your changes using the **Customize Collection** dialog.
+1. Click the pencil icon in the lower left corner of the screen. The **Customize Collection** dialog will appear.
+    ![](images/auth_guide_customize-collection.png)
+1. Fill in the properties for the collection:
+    - **Collection Name:** The name of the collection.
+    - **Collection URL:** A shareable URL for the collection.
+    - **Background Image:** The background image for the colleciton. You can use an image from Bing, or import an image from your OneDrive. Supported image formats are: .jpg, .jpeg, .png, .gif.
+    - **Background Colors:** Set the background colors to use for timelines and exhibits.
+    - **Collection Options**
+        - **Publish:** When checked, this setting makes the collection publicly searchable.
+        - **Allow Others to Edit:** When checked, this setting enables others to edit your collection with the same level of permissions that you have. When this option is checked the **Manage Editors** button will appear. Check **Default Collection** to prevent others from deleting the collection.
 1. Click **Save Collection** when you are finished.
 
-![](images/auth_guide_customize-collection.png)
+### To manage editors for a collection ###
 
-### Collection Options ###
-- **Collection Name:** The name of the collection.
-- **Collection URL:** A shareable URL for the collection.
-- **Background Image:** The background image for the colleciton. You can use an image from Bing, or import an image from your OneDrive. Supported image formats are: .jpg, .jpeg, .png, .gif.
-- **Background Colors:** Set the background colors to use for timelines and exhibits.
-- **Collection Options**
-    - **Publish:** When checked, this setting makes the collection publicly searchable.
-    - **Allow Others to Edit:** When checked, this setting enables others to edit your collection with the same level of permissions that you have. When this option is checked the **Manage Editors** button will appear. Check **Default Collection** to prevent others from deleting the collection.
-
-### Manage Editors' List ###
-When editing is enabled on a collection (**Allow Others to Edit**), click **Manage Editors** to set which other ChronoZoom users have permission to edit the collection.
-
-**To Find and Add Users**
+When editing is enabled on a collection (**Allow Others to Edit**), click **Manage Editors** to allow other users to edit the collection.
 
 1. Click the pencil icon for the collection to manage.
 1. In **Collection Options**, check **Allow Others to Edit**.
@@ -76,7 +89,7 @@ When editing is enabled on a collection (**Allow Others to Edit**), click **Mana
 ## Work with Timelines ##
 A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
 
-**To create a timeline**
+### To create a timeline ###
 
 1. [Sign in](#sign-in) to ChronoZoom.
 1. Open a collection.
@@ -91,6 +104,17 @@ A timeline is a visual representation of a time period. Timelines can contain ot
     - Common Era (CE): The period after Julian Era 1
 1. Click the **Create Timeline** button to create the timeline.
 
+### To edit a timeline ###
+1. Navigate to the timeline you want to edit.
+1. Click the pencil icon in the lower left corner. The **Edit Timeline** dialog will appear.
+1. Click the **Update Timeline** button to save your changes.
+
+### To delete a timeline ###
+
+1. Navigate to the timeline you want to delete.
+1. Click the pencil icon in the lower left corner. The **Edit Timeline** dialog will appear.
+1. Click the **Delete Timeline** button to delete the timeline. Note that this cannot be undone.
+
 ## Work with Exhibits ##
 An exhibit consists of a set of content items (artifacts), and is contained in a timeline within a collection. Content items can be one of the following types:
 - Image
@@ -98,7 +122,7 @@ An exhibit consists of a set of content items (artifacts), and is contained in a
 - Audio
 - Video
 
-**To create an exhibit**
+### To create an exhibit ###
 
 1. [Sign in](#sign-in) to ChronoZoom.
 1. Open a collection.
@@ -114,17 +138,15 @@ An exhibit consists of a set of content items (artifacts), and is contained in a
     - Click the "X" to delete an artifact.
 1. Click **Create Exhibit** to save the exhibit.
 
-**To edit an exhibit**
+### To edit an exhibit ###
 
 1. Navigate to the exhibit you want to edit.
 1. Click the pencil icon at the top of the exhibit. The **Edit Exhibit** dialog will appear.
 1. Make your changes.
 1. Click **Update Exhibit** to save your changes.
 
-### Add Artifacts to an Exhibit ###
+### To add an artifact to an exhibit ###
 An artifact is a media item such as an image, video, PDF, or OneDrive document. Each exhibit or timeline you create can have one or more artifacts. Each exhibit must contain at least one artifact.
-
-**To add an artifact to an exhibit**
 
 1. Edit an existing exhibit, or follow the steps in [](#work-with-exhibits) to create a new exhibit.
 1. Click **Create Artifact** to create a new artifact. The **Create New** dialog will appear.
@@ -139,14 +161,14 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
     - **Description:** Text to describe the artifact. You can use Markdown to format the description text. Click **preview** to see how the text will appear. Click **help** for Markdown editing hints.
 1. Click **Create Artifact** to finish adding the artifact. The artifact will appear in the list of artifacts for the exhibit.
 
-**To edit an artifact**
+### To edit an artifact ###
 
 1. Navigate to the exhibit that contains the artifact you want to edit.
 1. Click the pencil icon in the lower right corner of the artifact.
 1. Make your changes.
 1. Click **Update Artifact** to save your changes.
 
-**To delete an artifact**
+### To delete an artifact ###
 
 1. Navigate to the exhibit that contains the artifact you want to edit.
 1. Click the pencil icon at the top of the exhibit.
@@ -160,7 +182,7 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 ## Work with Tours ##
 A tour is a sequenced presentation that advances automatically through elements within a timeline and/or collection. You can add a custom soundtrack for your tour.
 
-**To create a tour**
+### To create a tour ###
 
 1. [Sign in](#sign-in) to ChronoZoom.
 1. Open a collection.
@@ -176,28 +198,39 @@ A tour is a sequenced presentation that advances automatically through elements 
 1. Enter a load time, in seconds, for the tour stop. This sets the amount of time that should elapse before the stop is displayed. For example, if you set a load time of ten seconds, the previous stop will display for ten seconds before the current stop is shown.
 1. Click **Create Tour** to save the tour.
 
-**To view your tours**
+### To view a tour ###
 
 The **My Tours** dialog shows the tours you have created, and provides options for viewing, editing, and sharing tours.
 
-1. [Sign in](#sign-in) to ChronoZoom.
-1. Open a collection.
 1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear, showing a list of all the tours you have created.
 
     ![](images/auth_guide_edit-tour.png)
+1. Locate the tour you want to view, then click **View**.
 
-    - **To view a tour:** Locate the tour you want to view, then click **View**.
-    - **To edit a tour:** Locate the tour you want to edit, then click **Edit** and make your changes. Click **Update Tour** to save your changes.
-    - **To get a link for the tour:** Locate the tour you want to link, then click **Link**. You will be presented with a direct link for the tour. Click **CTRL + C** to copy the URL to your clipboard.
-    - **To share a tour on Twitter:** Locate the tour you want to share, then click the Twitter icon. This will open a Twitter page where you can share the tour with your Twitter followers.
-    - **To delete a tour:** Locate the tour you want to delete, then click **Edit**. Click **Delete Tour** to delete the tour.
+### To edit a tour ###
+1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear.
+1. Locate the tour you want to edit, then click **Edit** and make your changes.
+1. Click **Update Tour** to save your changes.
+
+### To get a link for a tour: ###
+1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear.
+1. Locate the tour for which you want an URL, then click **Link**. You will be presented with a direct link for the tour.
+1. Click **CTRL + C** to copy the URL to your clipboard.
+
+### To share a tour on Twitter ###
+1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear.
+1. Locate the tour you want to share, then click the Twitter icon. This will open a Twitter page where you can share the tour with your Twitter followers.
+
+### To delete a tour ###
+1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear.
+1. Locate the tour you want to delete, then click **Edit**. Click **Delete Tour** to delete the tour.
 
 ## Copy and Paste, Favorites, and Twitter ##
 You can copy and paste content from one collection or timeline to another, add a collection or timeline to a list of favorites, and share your collection or timeline using Twitter. In the bottom right corner of each timeline and collection there are four icons: **Copy**, **Paste**, **Favorite**, and **Twitter**.
 
 ![](images/auth_guide_favorites-copy-paste.png)
 
-**To copy and paste a timeline or collection**
+### To copy and paste a timeline or collection ###
 
 1. Navigate to the timeline you want to copy.
 1. Click the copy icon ![](images/auth_guide_copy-icon.png) to copy all of the content from the timeline.
@@ -205,11 +238,11 @@ You can copy and paste content from one collection or timeline to another, add a
 1. Click the paste icon: ![](images/auth_guide_paste-icon.png)
 1. Refresh your browser to see the newly pasted content.
 
-**To add a timeline or collection to your list of favorites**
+### To add a timeline or collection to your list of favorites ###
 
 - Click the favorite icon ![](images/auth_guide_favorite-icon.png) to add a timeline or collection to your list of favorites. To see your list of favorites, navigate to **My Collections**. Favorites are listed on the right side. To remove a favorite, click the favorite icon again.
 
-**To share a timeline or collection on Twitter**
+### To share a timeline or collection on Twitter ###
 
 - Click the Twitter icon ![](images/auth_guide_share-icon.png) to open a Twitter page where you can share your timeline with your Twitter followers.
 
