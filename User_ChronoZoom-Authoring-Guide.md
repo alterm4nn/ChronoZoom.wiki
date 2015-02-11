@@ -156,6 +156,41 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 
 ![](images/auth_guide_edit-exhibit.png)
 
+## Create a Tour ##
+A tour is a sequenced presentation that advances automatically through a timeline and/or collection.
+
+**To create a tour**
+
+1. [Sign in](#sign-in) to ChronoZoom.
+1. Open a collection.
+1. Click **Create**, then **Create Tour**. The **Create Tour** dialog will appear.
+![](images/auth_guide_create-tour.png)
+1. Fill in the properties for the tour:
+    - **Title:** The title for the tour.
+    - **Summary:** A descriptive paragraph or two, which you can format using Markdown.
+    - **MP3 Audio URL:** A URL referencing an MP3 audio file to use for a tour soundtrack.
+    - **Tour Stops:** The list of tour stops.
+1. Click **Add New Stop** to add a new stop on the tour. You will be prompted to select an element (timeline or exhibit). The element will be added to the list of tour stops.
+1. Add a description for the tour stop. You can format the description using Markdown.
+1. Enter a load time, in seconds, for the tour stop. This sets the amount of time that should elapse before the stop is displayed. For example, if you set a load time of ten seconds, the previous stop will display for ten seconds before the current stop is shown.
+1. Click **Create Tour** to save the tour.
+
+**To view your tours**
+
+The **My Tours** dialog shows the tours you have created, and provides options for viewing, editing, and sharing tours.
+
+1. [Sign in](#sign-in) to ChronoZoom.
+1. Open a collection.
+1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear, showing a list of all the tours you have created.
+
+    ![](images/auth_guide_edit-tour.png)
+
+    - **To view a tour:** Locate the tour you want to view, then click **View**.
+    - **To edit a tour:** Locate the tour you want to edit, then click **Edit** and make your changes. Click **Update Tour** to save your changes.
+    - **To get a link for the tour:** Locate the tour you want to link, then click **Link**. You will be presented with a direct link for the tour. Click **CTRL + C** to copy the URL to your clipboard.
+    - **To share a tour on Twitter:** Locate the tour you want to share, then click the Twitter icon. This will open a Twitter page where you can share the tour with your Twitter followers.
+    - **To delete a tour:** Locate the tour you want to delete, then click **Edit**. Click **Delete Tour** to delete the tour.
+
 ## Copy and Paste, Favorites, and Twitter ##
 You can copy and paste content from one collection or timeline to another, add a collection or timeline to a list of favorites, and share your collection or timeline using Twitter. In the bottom right corner of each timeline and collection there are four icons: **Copy**, **Paste**, **Favorite**, and **Twitter**.
 
@@ -167,16 +202,14 @@ You can copy and paste content from one collection or timeline to another, add a
 1. Click the copy icon ![](images/auth_guide_copy-icon.png) to copy all of the content from the timeline.
 1. Navigate to the timeline or collection you want to paste the content into. You can create a new [timeline](#create-a-timeline) or [collection](#create-a-collection) if needed.
 1. Click the paste icon: ![](images/auth_guide_paste-icon.png)
+1. Refresh your browser to see the newly pasted content.
 
 **To add a timeline or collection to your list of favorites**
 
-- Click the favorite icon ![](images/auth_guide_favorite-icon.png) to add the timeline to your list of favorites. To see your list of favorite timelines, navigate to **My Collections**. **Favorite Timelines** are listed on the right side.
+- Click the favorite icon ![](images/auth_guide_favorite-icon.png) to add a timeline or collection to your list of favorites. To see your list of favorites, navigate to **My Collections**. Favorites are listed on the right side. To remove a favorite, click the favorite icon again.
 
 **To share a timeline or collection on Twitter**
 
 - Click the Twitter icon ![](images/auth_guide_share-icon.png) to open a Twitter page where you can share your timeline with your Twitter followers.
 
 ## Import/Export Collections ##
-
-
-## Create a Tour ##
