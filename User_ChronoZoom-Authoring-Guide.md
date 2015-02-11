@@ -6,9 +6,10 @@ See also: [ChronoZoom User Guide](http://join.chronozoomproject.org/user-guide/ 
 ## Contents ##
 - [Get Started](#get-started)
 - [Research and Planning](#research-and-planning)
-- [Create a Collection](#create-a-collection)
-- [Create a Timeline](#create-a-timeline)
-- [Create an Exhibit](#create-an-exhibit)
+- [Work with Collections](#work-with-collections)
+- [Work with Timelines](#work-with-timelines)
+- [Work with Exhibits](#work-with-exhibits)
+- [Work with Tours](#work-with-tours)
 
 ## Sign In ##
 Before you start, you will need to sign in using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
@@ -18,14 +19,14 @@ Before you start, you will need to sign in using either a Windows Live&#8482;, G
 
 ![Login](images/auth_guide_sign-in.png)
 
-Once you have signed in, you will need to [create a collection](#create-a-collection) before you can do anything else.
+Once you have signed in, you will need to [Work with Collections](#work-with-collections) before you can do anything else.
 
 ## Research and Planning ##
 Doing a bit of research and planning will make creating content in ChronoZoom much more efficient. During this phase, you will get to spend some time learning about history! You might find it helpful to create a spreadsheet to track the items you want to cover. The following example spreadsheet shows a list of exhibits for a proposed timeline documenting the UFO phenomenon beginning in 1947 with the famous sighting that gave us the term "Flying Saucer". Each sheet represents the exhibits that are associated with a particular timeline or collection.
 
 [UFO_Phenomenon_Timeline_Priorities.xlsx](assets/UFO_Phenomenon_Timeline_Priorities.xlsx)
 
-## Create a Collection ##
+## Work with Collections ##
 A collection contains a set of timelines and other content, and will be the starting point for any content you create. You can create as many collections as you like. When you sign in for the first time, you should see a blank collection similar to the following image.
 
 ![](images/auth_guide_blank-collection.png)
@@ -72,7 +73,7 @@ When editing is enabled on a collection (**Allow Others to Edit**), click **Mana
 1. Click **Keep Changes** to save your changes.
 
 
-## Create a Timeline ##
+## Work with Timelines ##
 A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
 
 **To create a timeline**
@@ -90,7 +91,7 @@ A timeline is a visual representation of a time period. Timelines can contain ot
     - Common Era (CE): The period after Julian Era 1
 1. Click the **Create Timeline** button to create the timeline.
 
-## Create an Exhibit ##
+## Work with Exhibits ##
 An exhibit consists of a set of content items (artifacts), and is contained in a timeline within a collection. Content items can be one of the following types:
 - Image
 - PDF
@@ -125,7 +126,7 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 
 **To add an artifact to an exhibit**
 
-1. Edit an existing exhibit, or follow the steps in [](#create-an-exhibit) to create a new exhibit.
+1. Edit an existing exhibit, or follow the steps in [](#work-with-exhibits) to create a new exhibit.
 1. Click **Create Artifact** to create a new artifact. The **Create New** dialog will appear.
     ![](images/auth_guide_create-artifact.png)
 1. Enter a title for the artifact.
@@ -156,8 +157,8 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 
 ![](images/auth_guide_edit-exhibit.png)
 
-## Create a Tour ##
-A tour is a sequenced presentation that advances automatically through a timeline and/or collection.
+## Work with Tours ##
+A tour is a sequenced presentation that advances automatically through elements within a timeline and/or collection. You can add a custom soundtrack for your tour.
 
 **To create a tour**
 
@@ -200,7 +201,7 @@ You can copy and paste content from one collection or timeline to another, add a
 
 1. Navigate to the timeline you want to copy.
 1. Click the copy icon ![](images/auth_guide_copy-icon.png) to copy all of the content from the timeline.
-1. Navigate to the timeline or collection you want to paste the content into. You can create a new [timeline](#create-a-timeline) or [collection](#create-a-collection) if needed.
+1. Navigate to the timeline or collection you want to paste the content into. You can create a new [timeline](#work-with-timelines) or [collection](#work-with-collections) if needed.
 1. Click the paste icon: ![](images/auth_guide_paste-icon.png)
 1. Refresh your browser to see the newly pasted content.
 
