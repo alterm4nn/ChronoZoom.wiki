@@ -33,6 +33,8 @@ See also: [ChronoZoom User Guide](http://join.chronozoomproject.org/user-guide/ 
     - [To add a timeline or collection to your list of favorites](#to-add-a-timeline-or-collection-to-your-list-of-favorites)
     - [To share a timeline or collection on Twitter](#to-share-a-timeline-or-collection-on-twitter)
 - [Import/Export Collections](#importexport-collections)
+    - [To export a collection](#to-export-a-collection)
+    - [To import a collection](#to-import-a-collection)
 
 ## Sign In ##
 Before you start, you will need to sign in using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
