@@ -10,6 +10,7 @@ See also: [ChronoZoom User Guide](http://join.chronozoomproject.org/user-guide/ 
     - [To create a new collection](#to-create-a-new-collection)
     - [To edit collection properties](#to-edit-collection-properties)
     - [To manage editors for a collection](#to-manage-editors-for-a-collection)
+    - [To delete a collection](#to-delete-a-collection)
 - [Work with Timelines](#work-with-timelines)
     - [To create a timeline](#to-create-a-timeline)
     - [To edit a timeline](#to-edit-a-timeline)
@@ -27,6 +28,11 @@ See also: [ChronoZoom User Guide](http://join.chronozoomproject.org/user-guide/ 
     - [To get a link for a tour](#to-get-a-link-for-a-tour)
     - [To share a tour on Twitter](#to-share-a-tour-on-twitter)
     - [To delete a tour](#to-delete-a-tour)
+- [Copy and Paste, Favorites, and Twitter](#copy-and-paste-favorites-and-twitter)
+    - [To copy and paste a timeline or collection](#to-copy-and-paste-a-timeline-or-collection)
+    - [To add a timeline or collection to your list of favorites](#to-add-a-timeline-or-collection-to-your-list-of-favorites)
+    - [To share a timeline or collection on Twitter](#to-share-a-timeline-or-collection-on-twitter)
+- [Import/Export Collections](#importexport-collections)
 
 ## Sign In ##
 Before you start, you will need to sign in using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
@@ -85,6 +91,11 @@ When editing is enabled on a collection (**Allow Others to Edit**), click **Mana
 1. To remove a user from the Editors' List, click the "X" next to the name of the user you want to remove.
 1. Click **Keep Changes** to save your changes.
 
+### To delete a collection ###
+
+1. From **My Collections**, open the collection you would like to delete.
+1. Click the pencil icon in the lower left corner of the screen. The **Customize Collection** dialog will appear.
+1. Click the **Delete Collection** button to delete the collection. Note that if the collection has been set as default, this option will not be available. To delete a default collection, first set a different collection as the default collection, then repeat these steps to delete the collection.
 
 ## Work with Timelines ##
 A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
@@ -200,9 +211,9 @@ A tour is a sequenced presentation that advances automatically through elements 
 
 ### To view a tour ###
 
-The **My Tours** dialog shows the tours you have created, and provides options for viewing, editing, and sharing tours.
+The **My Tours** dialog shows the tours you have created within a particular collection, and provides options for viewing, editing, and sharing tours.
 
-1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear, showing a list of all the tours you have created.
+1. Click **View**, then **Guided Tours**. The **My Tours** dialog will appear, showing a list of all the tours you have created.
 
     ![](images/auth_guide_edit-tour.png)
 1. Locate the tour you want to view, then click **View**.
@@ -213,12 +224,12 @@ The **My Tours** dialog shows the tours you have created, and provides options f
 1. Click **Update Tour** to save your changes.
 
 ### To get a link for a tour: ###
-1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear.
+1. Click **View**, then **Guided Tours**. The **My Tours** dialog will appear.
 1. Locate the tour for which you want an URL, then click **Link**. You will be presented with a direct link for the tour.
 1. Click **CTRL + C** to copy the URL to your clipboard.
 
 ### To share a tour on Twitter ###
-1. Click **Create**, then **Edit Tours**. The **My Tours** dialog will appear.
+1. Click **View**, then **Guided Tours**. The **My Tours** dialog will appear.
 1. Locate the tour you want to share, then click the Twitter icon. This will open a Twitter page where you can share the tour with your Twitter followers.
 
 ### To delete a tour ###
@@ -247,3 +258,18 @@ You can copy and paste content from one collection or timeline to another, add a
 - Click the Twitter icon ![](images/auth_guide_share-icon.png) to open a Twitter page where you can share your timeline with your Twitter followers.
 
 ## Import/Export Collections ##
+ChronoZoom's import/export feature lets you create offline copies of collections that can be re-imported at a later time. You can use this to back up your collections, and share them with others. Collections are represented using JSON data.
+
+### To export a collection ###
+
+1. Navigate to **My Collections** and open the collection you want to export.
+1. Click **Create**, then click **Export Collection**. You may or may not be prompted to provide a filename, depending on which browser you are using. The default filename is *cz.mycollection.json*. Check your downloads folder for the file.
+
+### To import a collection ###
+
+1. Click **Create**, then click **Import Collection**.
+1. Select the JSON file to import, then click **Open**. The collection will be imported.
+
+    **Notes:**
+    - Imports are always unpublished, so that you can edit the collection before choosing to publish it.
+    - If the collection being imported has the same name as an existing collection, it will not overwrite the existing collection. Instead, a number will be appended to the name (for example "-2"). You can [delete](#to-delete-a-collection) or [rename](#to-edit-collection-properties) the collection as needed.
