@@ -156,10 +156,27 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 
 ![](images/auth_guide_edit-exhibit.png)
 
-## Favorites, Copy and Paste, and Twitter ##
-You can copy and paste content from one timeline to another, add timelines to a list of favorites, and share your timeline using Twitter. In the bottom right corner of each timeline there are four icons: **Copy**, **Paste**, **Favorite**, and **Twitter**.
+## Copy and Paste, Favorites, and Twitter ##
+You can copy and paste content from one collection or timeline to another, add a collection or timeline to a list of favorites, and share your collection or timeline using Twitter. In the bottom right corner of each timeline and collection there are four icons: **Copy**, **Paste**, **Favorite**, and **Twitter**.
+
 ![](images/auth_guide_favorites-copy-paste.png)
 
-**To add a timeline to your list of favorites**
+**To copy and paste a timeline or collection**
 
-- Click the star icon to add the timeline to your list of favorites. To see your list of favorite timelines, navigate to **My Collections**. **Favorite Timelines** are listed on the right side.
+1. Navigate to the timeline you want to copy.
+1. Click the copy icon ![](images/auth_guide_copy-icon.png) to copy all of the content from the timeline.
+1. Navigate to the timeline or collection you want to paste the content into. You can create a new [timeline](#create-a-timeline) or [collection](#create-a-collection) if needed.
+1. Click the paste icon: ![](images/auth_guide_paste-icon.png)
+
+**To add a timeline or collection to your list of favorites**
+
+- Click the favorite icon ![](images/auth_guide_favorite-icon.png) to add the timeline to your list of favorites. To see your list of favorite timelines, navigate to **My Collections**. **Favorite Timelines** are listed on the right side.
+
+**To share a timeline or collection on Twitter**
+
+- Click the Twitter icon ![](images/auth_guide_share-icon.png) to open a Twitter page where you can share your timeline with your Twitter followers.
+
+## Import/Export Collections ##
+
+
+## Create a Tour ##
