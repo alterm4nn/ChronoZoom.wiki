@@ -107,19 +107,24 @@ An exhibit consists of a set of content items (artifacts), and is contained in a
     ![](images/auth_guide_create-exhibit.png)
 1. Enter a title for the exhibit.
 1. Specify a year or an exact date for the exhibit. Check **Circa/Approximate** if the exact date or year is unknown. The exhibit will have a dotted line to reflect this fact.
-1. Click **Create Artifact** to begin adding artifacts (see next section for more details).
+1. Click **Create Artifact** to add an artifact. You can add up to nine artifacts. See [Add Artifacts to an Exhibit](#add-artifacts-to-an-exhibit) for more details.
+    - Click and drag to change the order of artifacts in the list.
+    - Double-click an artifact to edit it.
+    - Click the "X" to delete an artifact.
 1. Click **Create Exhibit** to save the exhibit.
 
 **To edit an exhibit**
+
 1. Navigate to the exhibit you want to edit.
 1. Click the pencil icon at the top of the exhibit. The **Edit Exhibit** dialog will appear.
 1. Make your changes.
 1. Click **Update Exhibit** to save your changes.
 
-## Add Artifacts to an Exhibit ##
-An artifact is a media item such as an image, video, PDF, or OneDrive document. Each exhibit or timeline you create can have one or more artifacts. Exhibits must contain at least one artifact.
+### Add Artifacts to an Exhibit ###
+An artifact is a media item such as an image, video, PDF, or OneDrive document. Each exhibit or timeline you create can have one or more artifacts. Each exhibit must contain at least one artifact.
 
 **To add an artifact to an exhibit**
+
 1. Edit an existing exhibit, or follow the steps in [](#create-an-exhibit) to create a new exhibit.
 1. Click **Create Artifact** to create a new artifact. The **Create New** dialog will appear.
     ![](images/auth_guide_create-artifact.png)
@@ -134,7 +139,27 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 1. Click **Create Artifact** to finish adding the artifact. The artifact will appear in the list of artifacts for the exhibit.
 
 **To edit an artifact**
-1. Navigate to the exhibit which contains the artifact you want to edit.
+
+1. Navigate to the exhibit that contains the artifact you want to edit.
 1. Click the pencil icon in the lower right corner of the artifact.
 1. Make your changes.
 1. Click **Update Artifact** to save your changes.
+
+**To delete an artifact**
+
+1. Navigate to the exhibit that contains the artifact you want to edit.
+1. Click the pencil icon at the top of the exhibit.
+1. In the list of artifacts, click the "X" next to the artifact you want to delete.
+1. Click **Update Exhibit** to save your changes.
+
+**Note:** You can also edit an artifact by double-clicking it in the list of artifacts in the **Edit Exhibit** dialog.
+
+![](images/auth_guide_edit-exhibit.png)
+
+## Favorites, Copy and Paste, and Twitter ##
+You can copy and paste content from one timeline to another, add timelines to a list of favorites, and share your timeline using Twitter. In the bottom right corner of each timeline there are four icons: **Copy**, **Paste**, **Favorite**, and **Twitter**.
+![](images/auth_guide_favorites-copy-paste.png)
+
+**To add a timeline to your list of favorites**
+
+- Click the star icon to add the timeline to your list of favorites. To see your list of favorite timelines, navigate to **My Collections**. **Favorite Timelines** are listed on the right side.
