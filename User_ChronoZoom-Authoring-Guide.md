@@ -44,7 +44,7 @@ Before you start, you will need to sign in using either a Windows Live&#8482;, G
 
 ![Login](images/auth_guide_sign-in.png)
 
-Once you have signed in, you will need to [Work with Collections](#work-with-collections) before you can do anything else.
+Once you have signed in, you will need to [create a new collection](#to-create-a-new-collection) before you can do anything else.
 
 ## Research and Planning ##
 Doing a bit of research and planning will make creating content in ChronoZoom much more efficient. During this phase, you will get to spend some time learning about history! You might find it helpful to create a spreadsheet to track the items you want to cover. The following example spreadsheet shows a list of exhibits for a proposed timeline documenting the UFO phenomenon beginning in 1947 with the famous sighting that gave us the term "Flying Saucer". Each sheet represents the exhibits that are associated with a particular timeline or collection.
