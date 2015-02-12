@@ -122,13 +122,16 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 ### To edit a timeline ###
 1. Navigate to the timeline you want to edit.
 1. Click the pencil icon in the lower left corner. The **Edit Timeline** dialog will appear.
+1. Make your changes.
 1. Click the **Update Timeline** button to save your changes.
 
 ### To delete a timeline ###
 
 1. Navigate to the timeline you want to delete.
 1. Click the pencil icon in the lower left corner. The **Edit Timeline** dialog will appear.
-1. Click the **Delete Timeline** button to delete the timeline. Note that this cannot be undone.
+1. Click the **Delete Timeline** button to delete the timeline.
+
+**IMPORTANT:** This cannot be undone. When you delete a timeline, all nested content (exhibits and timelines) will be deleted as well.
 
 ## Work with Exhibits ##
 An exhibit consists of a set of content items (artifacts), and is contained in a timeline within a collection. Content items can be one of the following types:
