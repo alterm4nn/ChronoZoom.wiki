@@ -81,7 +81,7 @@ By default the collection contains one timeline with the same name as the collec
 
 ### To manage editors for a collection ###
 
-When editing is enabled on a collection ([set the **Allow Others to Edit** option](#to-edit-a-collection)), click the **Manage Editors** button to allow other users to edit the collection.
+When editing is enabled on a collection ([set the **Allow Others to Edit** option](#to-edit-a-collection)), click the **Manage Editors** button to add other users to the list of editors for the collection.
 
 1. Click the pencil icon for the collection to manage.
 1. In **Collection Options**, check **Allow Others to Edit**.
