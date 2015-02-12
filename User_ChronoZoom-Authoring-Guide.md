@@ -107,7 +107,7 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 ### To create a timeline ###
 
 1. [Sign in](#sign-in) to ChronoZoom.
-1. Open a collection.
+1. Click **My Collections** and open a collection.
 1. Click **Create**, then **Create Timeline**.
 1. Within a collection, position your cursor near the point you would like the timeline to begin, then click and drag to create the timeline. The **Create Timeline** dialog appears.
 1. Enter a **Title**.
@@ -143,7 +143,7 @@ An exhibit consists of a set of content items (artifacts), and is contained in a
 ### To create an exhibit ###
 
 1. [Sign in](#sign-in) to ChronoZoom.
-1. Open a collection.
+1. Click **My Collections** and open a collection.
 1. Click **Create**, then **Create Exhibit**.
 1. Zoom in to the regime that is the most appropriate for the length of the exhibit you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
 1. Click the timeline to which the exhibit should be added. The **Create Exhibit** dialog will appear.
@@ -188,6 +188,8 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 1. Make your changes.
 1. Click **Update Artifact** to save your changes.
 
+**Note:** You can also edit an artifact by double-clicking it in the list of artifacts in the **Edit Exhibit** dialog.
+
 ### To delete an artifact ###
 
 1. Navigate to the exhibit that contains the artifact you want to edit.
@@ -195,17 +197,15 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 1. In the list of artifacts, click the "X" next to the artifact you want to delete.
 1. Click **Update Exhibit** to save your changes.
 
-**Note:** You can also edit an artifact by double-clicking it in the list of artifacts in the **Edit Exhibit** dialog.
-
 ![](images/auth_guide_edit-exhibit.png)
 
 ## Work with Tours ##
-A tour is a sequenced presentation that advances automatically through elements within a timeline and/or collection. You can add a custom soundtrack for your tour.
+A tour is a sequenced presentation that advances automatically through elements within a timeline and/or collection. Optionally, you can also add a custom soundtrack for your tour.
 
 ### To create a tour ###
 
 1. [Sign in](#sign-in) to ChronoZoom.
-1. Open a collection.
+1. Click **My Collections** and open a collection.
 1. Click **Create**, then **Create Tour**. The **Create Tour** dialog will appear.
 ![](images/auth_guide_create-tour.png)
 1. Fill in the properties for the tour:
@@ -213,10 +213,17 @@ A tour is a sequenced presentation that advances automatically through elements 
     - **Summary:** A descriptive paragraph or two, which you can format using Markdown.
     - **MP3 Audio URL:** A URL referencing an MP3 audio file to use for a tour soundtrack.
     - **Tour Stops:** The list of tour stops.
-1. Click **Add New Stop** to add a new stop on the tour. You will be prompted to select an element (timeline or exhibit). The element will be added to the list of tour stops.
+1. Add tour stops (see next procedure for details).
+1. Click **Create Tour** to save the tour when you are finished.
+
+### To add a tour stop ###
+
+1. Open a tour to edit, or create a new tour.
+1. In the **Create Tour** dialog, click **Add New Stop** to add a new stop on the tour. You will be prompted to select an element (timeline or exhibit). The element will be added to the list of tour stops.
 1. Add a description for the tour stop. You can format the description using Markdown.
 1. Enter a load time, in seconds, for the tour stop. This sets the amount of time that should elapse before the stop is displayed. For example, if you set a load time of ten seconds, the previous stop will display for ten seconds before the current stop is shown.
-1. Click **Create Tour** to save the tour.
+1. Arrange the order of stops by clicking and dragging the items in the **Tour Stops** list.
+1. Click **Create Tour** to save the tour when you are finished adding stops.
 
 ### To view a tour ###
 
