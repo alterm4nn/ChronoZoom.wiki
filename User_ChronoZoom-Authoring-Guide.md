@@ -151,7 +151,7 @@ An exhibit consists of a set of content items (artifacts), and is contained in a
     ![](images/auth_guide_create-exhibit.png)
 1. Enter a title for the exhibit.
 1. Specify a year or an exact date for the exhibit. Check **Circa/Approximate** if the exact date or year is unknown. The exhibit will have a dotted line to reflect this fact.
-1. Click **Create Artifact** to add an artifact. You can add up to nine artifacts. See [Add Artifacts to an Exhibit](#add-artifacts-to-an-exhibit) for more details.
+1. Click **Create Artifact** to add an artifact. You can add up to nine artifacts. See [To add an artifact to an exhibit](#to-add-an-artifact-to-an-exhibit) for more details. Within the exhibit's list of artifacts, you can:
     - Click and drag to change the order of artifacts in the list.
     - Double-click an artifact to edit it.
     - Click the "X" to delete an artifact.
@@ -161,19 +161,20 @@ An exhibit consists of a set of content items (artifacts), and is contained in a
 
 1. Navigate to the exhibit you want to edit.
 1. Click the pencil icon at the top of the exhibit. The **Edit Exhibit** dialog will appear.
+    ![](images/auth_guide_edit-exhibit-2.png)
 1. Make your changes.
 1. Click **Update Exhibit** to save your changes.
 
 ### To add an artifact to an exhibit ###
 An artifact is a media item such as an image, video, PDF, or OneDrive document. Each exhibit or timeline you create can have one or more artifacts. Each exhibit must contain at least one artifact.
 
-1. Edit an existing exhibit, or follow the steps in [](#work-with-exhibits) to create a new exhibit.
+1. Open an exhibit for editing. If you do not have an exhibit, you can [create a new exhibit](#to-create-an-exhibit) to edit.
 1. Click **Create Artifact** to create a new artifact. The **Create New** dialog will appear.
     ![](images/auth_guide_create-artifact.png)
 1. Enter a title for the artifact.
-1. You can import an image or video from Bing, or your OneDrive account.
+1. You can import media from Bing, or your OneDrive account, or enter a URL.
 1. Fill in applicable properties for the artifact:
-    - **URL of video or image:** The URL for the image or video. This field is automatically populated.
+    - **URL of video or image:** The URL for the image or video (this field is automatically populated when importing from Bing or OneDrive).
     - **Media Source:** The source of the image or video (for example Wikipedia).
     - **Media Type:** The type of media (Image, PDF, Video, OneDrive Image, OneDrive Document).
     - **Attribution:** The name of the creator/author of the artifact. This field is automatically populated.
