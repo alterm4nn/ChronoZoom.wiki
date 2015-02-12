@@ -147,6 +147,7 @@ An exhibit consists of a set of content items (artifacts), and is contained in a
 1. Click **Create**, then **Create Exhibit**.
 1. Zoom in to the regime that is the most appropriate for the length of the exhibit you are creating (Cosmos, Earth, Life, Prehistory, Humanity).
 1. Click the timeline to which the exhibit should be added. The **Create Exhibit** dialog will appear.
+
     ![](images/auth_guide_create-exhibit.png)
 1. Enter a title for the exhibit.
 1. Specify a year or an exact date for the exhibit. Check **Circa/Approximate** if the exact date or year is unknown. The exhibit will have a dotted line to reflect this fact.
