@@ -261,7 +261,7 @@ You can copy and paste content from one collection or timeline to another, add a
 
 1. Navigate to the timeline you want to copy.
 1. Click the copy icon ![](images/auth_guide_copy-icon.png) to copy all of the content from the timeline.
-1. Navigate to the timeline or collection you want to paste the content into. You can create a new [timeline](#work-with-timelines) or [collection](#work-with-collections) if needed.
+1. Navigate to the timeline or collection you want to paste the content into. You can create a new [timeline](#work-with-timelines) or [collection](#work-with-collections) if needed. Be sure that the duration for the new timeline is at least as long as the timeline you have copied.
 1. Click the paste icon: ![](images/auth_guide_paste-icon.png)
 1. Refresh your browser to see the newly pasted content.
 
