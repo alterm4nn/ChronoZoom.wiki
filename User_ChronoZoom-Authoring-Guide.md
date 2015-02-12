@@ -69,7 +69,7 @@ By default the collection contains one timeline with the same name as the collec
 1. From **My Collections**, open the collection you would like to edit.
 1. Click the pencil icon in the lower left corner of the screen. The **Customize Collection** dialog will appear.
     ![](images/auth_guide_customize-collection.png)
-1. Fill in the properties for the collection:
+1. The collection properties are as follows:
     - **Collection Name:** The name of the collection.
     - **Collection URL:** A shareable URL for the collection.
     - **Background Image:** The background image for the colleciton. You can use an image from Bing, or import an image from your OneDrive. Supported image formats are: .jpg, .jpeg, .png, .gif.
@@ -81,7 +81,7 @@ By default the collection contains one timeline with the same name as the collec
 
 ### To manage editors for a collection ###
 
-When editing is enabled on a collection ([set the **Allow Others to Edit** option](#to-edit-a-collection)), click **Manage Editors** to allow other users to edit the collection.
+When editing is enabled on a collection ([set the **Allow Others to Edit** option](#to-edit-a-collection)), click the **Manage Editors** button to allow other users to edit the collection.
 
 1. Click the pencil icon for the collection to manage.
 1. In **Collection Options**, check **Allow Others to Edit**.
@@ -97,10 +97,12 @@ When editing is enabled on a collection ([set the **Allow Others to Edit** optio
 
 1. From **My Collections**, open the collection you would like to delete.
 1. Click the pencil icon in the lower left corner of the screen. The **Customize Collection** dialog will appear.
-1. Click the **Delete Collection** button to delete the collection. Note that if the collection has been set as default, this option will not be available. To delete a default collection, first set a different collection as the default collection, then repeat these steps to delete the collection.
+1. Click the **Delete Collection** button to delete the collection.
+
+**Note:** The default collection cannot be deleted. To delete a collection that has been set as the default collection, first set a different collection as the default, then repeat these steps to delete the collection.
 
 ## Work with Timelines ##
-A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and exhibits. You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
+A timeline is a visual representation of a time period. Timelines can contain other (child) timelines, and [exhibits](#work-with-exhibits). You can use timelines to depict a range of time such as the lifespan of a historical figure or period of a civilization.
 
 ### To create a timeline ###
 
