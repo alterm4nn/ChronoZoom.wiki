@@ -8,7 +8,7 @@ See also: [ChronoZoom User Guide](http://join.chronozoomproject.org/user-guide/ 
 - [Research and Planning](#research-and-planning)
 - [Work with Collections](#work-with-collections)
     - [To create a new collection](#to-create-a-new-collection)
-    - [To edit collection properties](#to-edit-collection-properties)
+    - [To edit a collection](#to-edit-a-collection)
     - [To manage editors for a collection](#to-manage-editors-for-a-collection)
     - [To delete a collection](#to-delete-a-collection)
 - [Work with Timelines](#work-with-timelines)
@@ -81,7 +81,7 @@ By default the collection contains one timeline with the same name as the collec
 
 ### To manage editors for a collection ###
 
-When editing is enabled on a collection (**Allow Others to Edit**), click **Manage Editors** to allow other users to edit the collection.
+When editing is enabled on a collection ([set the **Allow Others to Edit** option](#to-edit-a-collection)), click **Manage Editors** to allow other users to edit the collection.
 
 1. Click the pencil icon for the collection to manage.
 1. In **Collection Options**, check **Allow Others to Edit**.
@@ -274,4 +274,4 @@ ChronoZoom's import/export feature lets you create offline copies of collections
 
     **Notes:**
     - Imports are always unpublished, so that you can edit the collection before choosing to publish it.
-    - If the collection being imported has the same name as an existing collection, it will not overwrite the existing collection. Instead, a number will be appended to the name (for example "-2"). You can [delete](#to-delete-a-collection) or [rename](#to-edit-collection-properties) the collection as needed.
+    - If the collection being imported has the same name as an existing collection, it will not overwrite the existing collection. Instead, a number will be appended to the name (for example "-2"). You can [delete](#to-delete-a-collection) or [rename](#to-edit-a-collection) the collection as needed.
