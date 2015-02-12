@@ -52,7 +52,7 @@ Doing a bit of research and planning will make creating content in ChronoZoom mu
 [UFO_Phenomenon_Timeline_Priorities.xlsx](assets/UFO_Phenomenon_Timeline_Priorities.xlsx)
 
 ## Work with Collections ##
-A collection contains a set of timelines and other content, and will be the starting point for any content you create. You can create as many collections as you like. When you sign in for the first time, you should see a blank collection similar to the following image.
+A collection contains a set of timelines, and will be the starting point for any content you create. You can create as many collections as you like. When you sign in for the first time, you should see a blank collection similar to the following image.
 
 ![](images/auth_guide_blank-collection.png)
 
@@ -64,7 +64,7 @@ By default the collection contains one timeline with the same name as the collec
 1. Click **Create**, then **Create Collection**
 1. Enter a unique name for your collection, then click **OK**.
 
-### To edit collection properties ###
+### To edit a collection ###
 
 1. From **My Collections**, open the collection you would like to edit.
 1. Click the pencil icon in the lower left corner of the screen. The **Customize Collection** dialog will appear.
