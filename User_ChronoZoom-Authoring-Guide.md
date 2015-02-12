@@ -56,7 +56,7 @@ A collection contains a set of timelines, and will be the starting point for any
 
 ![](images/auth_guide_blank-collection.png)
 
-By default the collection contains one timeline with the same name as the collection. This is the **root** timeline, within which all child timelines must be nested. You can edit the properties of both the collection and the timeline by clicking the pencil icon for each.
+By default the collection contains one timeline with the same name as the collection. This is the **root** timeline, within which all child timelines must be nested. You can edit the properties of both the collection and the timeline by clicking the pencil icon ![](images/auth_guide_pencil-icon.png) for each.
 
 ### To create a new collection ###
 
