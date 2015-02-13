@@ -1,5 +1,11 @@
 # ChronoZoom Authoring Guide #
-This guide shows you all you need to know to make your own custom ChronoZoom timelines and exhibits.
+This guide shows you how to create and share your own unique historical explorations on ChronoZoom. Content in ChronoZoom is organized as follows:
+
+- A **collection** is the top level container. Each collection contains one root timeline, within which all other timelines are nested.
+- A **timeline** is a visual representation of a period of time, such as the Paleozoic era, or the Industrial Revolution. Timelines can contain other timelines, as well as exhibits.
+- An **exhibit** contains a set of content items known as artifacts.
+- An **artifact** is a media file, which can be an image, video or audio file, OneDrive Image, or OneDrive Document.
+- A **tour** is a sequenced presentation that advanced automatically through elements within a timeline and/or collection.
 
 See also: [ChronoZoom User Guide](User_ChronoZoom-User-Guide)
 
@@ -134,11 +140,13 @@ A timeline is a visual representation of a time period. Timelines can contain ot
 **IMPORTANT:** This cannot be undone. When you delete a timeline, all nested content (exhibits and timelines) will be deleted as well.
 
 ## Work with Exhibits ##
-An exhibit consists of a set of content items (artifacts), and is contained in a timeline within a collection. Content items can be one of the following types:
+An exhibit consists of a set of content items (artifacts), and is contained in a timeline within a collection. Artifacts can be one of the following types:
 - Image
 - PDF
 - Audio
 - Video
+- OneDrive Image
+- OneDrive Document
 
 ### To create an exhibit ###
 
@@ -200,7 +208,7 @@ An artifact is a media item such as an image, video, PDF, or OneDrive document. 
 ![](images/auth_guide_edit-exhibit.png)
 
 ## Work with Tours ##
-A tour is a sequenced presentation that advances automatically through elements within a timeline and/or collection. Optionally, you can also add a custom soundtrack for your tour.
+A tour is a sequenced presentation that advances automatically through elements within a timeline and/or collection. You can add a custom soundtrack for your tour.
 
 ### To create a tour ###
 
