@@ -1,11 +1,11 @@
 # ChronoZoom Authoring Guide #
 This guide shows you how to create and share your own unique historical explorations on ChronoZoom. Content in ChronoZoom is organized as follows:
 
-- A **collection** is the top level container. Each collection contains one root timeline, within which all other timelines are nested.
-- A **timeline** is a visual representation of a period of time, such as the Paleozoic era, or the Industrial Revolution. Timelines can contain other timelines, as well as exhibits.
-- An **exhibit** contains a set of content items known as artifacts.
-- An **artifact** is a media file, which can be an image, video or audio file, OneDrive Image, or OneDrive Document.
-- A **tour** is a sequenced presentation that advanced automatically through elements within a timeline and/or collection.
+- **Collections** are the top level container for content in ChronoZoom. Each collection contains one root timeline, within which all other timelines are nested.
+- **Timelines** are a visual representation of a period of time, such as the Paleozoic era, or the Industrial Revolution. Timelines can contain other timelines, as well as exhibits.
+- **Exhibits** are collections of multimedia content tied to a specific historical event of interest.
+- **Artifacts** are media files, including: images, video or audio files, OneDrive Images, and OneDrive Documents.
+- **Tours** are sequenced presentations that advance automatically through elements within a timeline and/or collection.
 
 See also: [ChronoZoom User Guide](User_ChronoZoom-User-Guide)
 
@@ -29,6 +29,7 @@ See also: [ChronoZoom User Guide](User_ChronoZoom-User-Guide)
     - [To delete an artifact](#to-delete-an-artifact)
 - [Work with Tours](#work-with-tours)
     - [To create a tour](#to-create-a-tour)
+    - [To add a tour stop](#to-add-a-tour-stop)
     - [To view a tour](#to-view-a-tour)
     - [To edit a tour](#to-edit-a-tour)
     - [To get a link for a tour](#to-get-a-link-for-a-tour)
@@ -247,7 +248,7 @@ The **My Tours** dialog shows the tours you have created within a particular col
 1. Locate the tour you want to edit, then click **Edit** and make your changes.
 1. Click **Update Tour** to save your changes.
 
-### To get a link for a tour: ###
+### To get a link for a tour ###
 1. Click **View**, then **Guided Tours**. The **My Tours** dialog will appear.
 1. Locate the tour for which you want an URL, then click **Link**. You will be presented with a direct link for the tour.
 1. Click **CTRL + C** to copy the URL to your clipboard.
