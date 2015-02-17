@@ -57,7 +57,7 @@ A timeline is a specified period of history within a Regime. Each timeline can b
 ![](images/user_guide_timelines.png)
 
 ## Breadcrumbs ##
-ChronoZoom tracks your progress into Big History via the breadcrumbs in the lower left-hand corner of your screen. The term comes from the trail of breadcrumbs left by Hansel and Gretel in the popular fairytale.
+ChronoZoom tracks your progress into Big History via the breadcrumbs in the upper left-hand corner of your screen. The term comes from the trail of breadcrumbs left by Hansel and Gretel in the popular fairytale.
 
 ![](images/user_guide_breadcrumbs.png)
 
