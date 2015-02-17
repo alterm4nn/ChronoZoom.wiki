@@ -61,7 +61,7 @@ ChronoZoom tracks your progress into Big History via the breadcrumbs in the uppe
 
 ![](images/user_guide_breadcrumbs.png)
 
-Breadcrumbs allow you to track your journey through ChronoZoom. In the example above, the breadcrumbs show that you have zoomed all the way to Babylonian History. Click on a desired Regime or Timeline to zoom in or out to that topic. Click the "<<" and ">>" icons to scroll within the breadcrumb list.
+Breadcrumbs allow you to track your journey through ChronoZoom. In the example above, the breadcrumbs show that you have zoomed all the way to Babylonian History. Click on a desired Regime or Timeline to zoom in or out to that topic. 
 
 <!-- ## Thresholds ##
 Looks like this has changed in the new UI. Can users still get to thresholds? How are they represented? -->
