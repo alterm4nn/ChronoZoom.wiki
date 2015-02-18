@@ -13,6 +13,7 @@
 - [Thresholds](#thresholds)
 - [Exhibits](#exhibits)
 - [Bibliography](#bibliography)
+- [Time Series](#time-series)
 
 ## Introduction ##
 ChronoZoom is an intuitive online time visualization tool that uses the concept of zooming to express the scope of time. With ChronoZoom, you can zoom from a timeline that covers decades to one that covers billions of years. This is something that a timeline drawn on paper could never do! Zooming makes it possible to view Big History in a whole new way. You can browse through history on ChronoZoom, and explore an array of historical data including articles, images, video and audio. ChronoZoom's timelines, exhibits and tours have been created by authors from a wide range of disciplines, and express unique and compelling views of history.
@@ -37,7 +38,7 @@ When you first visit ChronoZoom, you'll see a page with lists of featured conten
 ## Sign In ##
 Signing in with a user account will enable you to save a list of your favorite timelines and collections, and also [create your own custom content](User_ChronoZoom-Authoring-Guide) to share with the community!
 
-To sign in to ChronoZoom, start by clicking the sign-in icon ![](images/user_guide_sign-in-icon.png) in the upper right. You can sign in to ChronoZoom using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
+To sign in to ChronoZoom, start by clicking the sign-in icon ![](images/user_guide_sign-in-icon.png) in the upper right. You can sign in to ChronoZoom using either a Windows Live&#8482;, Google, or Yahoo! email account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
 - [Microsoft](http://windows.microsoft.com/en-us/windows-live/sign-up-create-account-how)
 - [Google](https://accounts.google.com/SignUp)
 - [Yahoo](https://overview.mail.yahoo.com/)
@@ -96,3 +97,12 @@ A bibliography is a list of sources for the information in the Exhibit. This is 
 ![](images/user_guide_bibliography.png)
 
 Information citing the source and link are provided. In addition, there are websites and journal publications also listed enabling you to conduct deeper research. You can close the Bibliography by clicking the X.
+
+## Time Series ##
+Time series data is used to show how a particular set of data changes over time. To see a collection of pre-loaded time series, click **View**, then **Time Series**, and then choose from the list.
+
+![](images/user_guide_select-time-series.png)
+
+Be sure to zoom in to the appropriate regime (for example zoom to the **Humanity** regime for a time series of 250 years, but zoom out to **Prehistory** for a time series of millions of years).
+
+![](images/user_guide_time-series.png)

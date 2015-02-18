@@ -7,10 +7,11 @@
 
 ### Project (General)
 - [How to Contribute](Project_How-to-Contribute)
-- <a href="http://chronozoom.tumblr.com/" target="_blank">ChronoZoom Blog</a>
 - <a href="http://chronozoom.tumblr.com/teach" target="_blank">Teaching Resources</a>
 - [About ChronoZoom Documentation](Project_About-Documentation)
 - [ChronoZoom Glossary](Project_ChronoZoom-Glossary)
+- <a href="http://chronozoom.tumblr.com/" target="_blank">ChronoZoom Blog</a>
+- <a href="https://www.facebook.com/ChronoZoom" target="_blank">Follow ChronoZoom on Facebook</a>
 
 ### Using ChronoZoom
 - [ChronoZoom User Guide](User_ChronoZoom-User-Guide)
