@@ -4,6 +4,8 @@
 
 - [Introduction](#introduction)
 - [Quick Start](#quick-start)
+- [ChronoZoom Intro Page](#chronozoom-intro-page)
+- [Sign In](#sign-in)
 - [ChronoZoom Controls](#chronozoom-controls)
 - [Regimes](#regimes)
 - [Timelines](#timelines)
@@ -27,10 +29,26 @@ If you're eager to dive in to ChronoZoom right now, try these things:
     - Search for a specific subject, such as Pluto or the Mayan calendar.
     - Click and drag to move around within the timelines. Use your mouse wheel to zoom in and out.
 
+## ChronoZoom Intro Page ##
+When you first visit ChronoZoom, you'll see a page with lists of featured content, and content that has been recently added. You can also change the background theme using the dropdown menu in the lower left corner.
+
+![](images/user_guide_cz-intro-screen.png)
+
+## Sign In ##
+Signing in with a user account will enable you to save a list of your favorite timelines and collections, and also [create your own custom content](User_ChronoZoom-Authoring-Guide) to share with the community!
+
+You can sign in to ChronoZoom using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
+- [Microsoft](http://windows.microsoft.com/en-us/windows-live/sign-up-create-account-how)
+- [Google](https://accounts.google.com/SignUp)
+- [Yahoo](https://overview.mail.yahoo.com/)
+
+![Login](images/auth_guide_sign-in.png)
+
+
 ## ChronoZoom Controls ##
 The following diagram shows ChronoZoom's navigational controls.
 
-![](images/user_guide_cz-1_labeled.png)
+[![](images/user_guide_cz-1_labeled.png)](images/user_guide_cz-1_labeled.png)
 
 Get the [ChronoZoom Quick Reference PDF](assets/CZ_User_Reference_Guide.pdf).
 
@@ -61,7 +79,7 @@ ChronoZoom tracks your progress into Big History via the breadcrumbs in the uppe
 
 ![](images/user_guide_breadcrumbs.png)
 
-Breadcrumbs allow you to track your journey through ChronoZoom. In the example above, the breadcrumbs show that you have zoomed all the way to Babylonian History. Click on a desired Regime or Timeline to zoom in or out to that topic. 
+Breadcrumbs allow you to track your journey through ChronoZoom. In the example above, the breadcrumbs show that you have zoomed all the way to Babylonian History. Click on a desired Regime or Timeline to zoom in or out to that topic.
 
 <!-- ## Thresholds ##
 Looks like this has changed in the new UI. Can users still get to thresholds? How are they represented? -->
