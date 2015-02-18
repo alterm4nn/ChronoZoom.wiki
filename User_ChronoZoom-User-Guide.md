@@ -30,14 +30,14 @@ If you're eager to dive in to ChronoZoom right now, try these things:
     - Click and drag to move around within the timelines. Use your mouse wheel to zoom in and out.
 
 ## ChronoZoom Intro Page ##
-When you first visit ChronoZoom, you'll see a page with lists of featured content, and content that has been recently added. You can also change the background theme using the dropdown menu in the lower left corner.
+When you first visit ChronoZoom, you'll see a page with lists of featured content, and content that has been recently published. You can change the background theme using the dropdown menu in the lower left corner.
 
 ![](images/user_guide_cz-intro-screen.png)
 
 ## Sign In ##
 Signing in with a user account will enable you to save a list of your favorite timelines and collections, and also [create your own custom content](User_ChronoZoom-Authoring-Guide) to share with the community!
 
-You can sign in to ChronoZoom using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
+To sign in to ChronoZoom, start by clicking the sign-in icon ![](images/user_guide_sign-in-icon.png) in the upper right. You can sign in to ChronoZoom using either a Windows Live&#8482;, Google, or Yahoo! user account. If you don't already have an email account, you will need to create one. You can use any of the following account types:
 - [Microsoft](http://windows.microsoft.com/en-us/windows-live/sign-up-create-account-how)
 - [Google](https://accounts.google.com/SignUp)
 - [Yahoo](https://overview.mail.yahoo.com/)
