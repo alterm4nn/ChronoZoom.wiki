@@ -12,8 +12,7 @@ If you are new to GitHub, we recommend reading [Learning to use GitHub for Chron
 - [Tools and Requirements](#tools-and-requirements)
 - [Get the ChronoZoom Source Code](#get-the-chronozoom-source-code)
 - [Workflow Overview](#workflow-overview)
-- [Deploy ChronoZoom to Azure](#deploy-chronozoom-to-azure)
-- [How to set up Bing search API](#how-to-set-up-bing-search-api)
+- [Create Databases for Testing and Development](#create-databases-for-testing-and-development)
 - [How to document code](#how-to-document-code)
 
 ----------
@@ -83,6 +82,8 @@ Service to manage log-ins from Microsoft, Google or Yahoo accounts.
 ----------
 
 ### Configure Web Essentials ###
+
+Follow these steps to set the appropriate options for Web Essentials.
 
 1. In Visual Studio, click **Tools**, then **Options**.
 1. In the **Options** dialog, expand the **Web Essentials** node.
@@ -217,84 +218,63 @@ If you're new to Git, there is a bit of a learning curve. Here are some helpful 
 
 ----------
 
-## Deploy ChronoZoom to Azure ##
-To test your changes, you will need to deploy ChronoZoom to Azure.
+## Create Databases for Testing and Development ##
 
-### Add a New Website ###
+ChronoZoom requires Microsoft SQL Server (2012 or 2014), which can be installed on a server or workstation, or hosted on Azure. Developers should create a local database for daily development, and an Azure database for testing.  The local database offers better performance, and it is easier to use from SQL Server Management Studio. An Azure database is required for testing, since ChronoZoom uses an Azure database in its production environment. Testing with an Azure database is critical, since it is possible for code that runs perfectly with a local database to fail with an Azure database. Some key differences include the following:
 
-Login to [Azure Management Portal](https://manage.windowsazure.com).
+- You need to use the full `WITH (NOLOCK)` locking hint syntax, rather than just `(NOLOCK)`.
+- You cannot specify a partition in your scripts (this makes sense for a cloud-based solution).
+- Most stored procedures that are built in to other editions aren't available on the Azure platform.
 
-At the bottom of the page, click the **+ NEW** bar and select the following options:
+Read more about [Azure SQL Guidelines and Limitations](https://msdn.microsoft.com/en-us/library/ee336245.aspx).
 
-**Compute** -> **Web Site** -> **Custom Create**
+### Install SQL Server on a Workstation ###
 
-In the **Create Web Site** dialog, fill in the fields as follows:
+ChronoZoom can be run with the following SQL versions:
+- [SQL Server 2014 Express](http://www.microsoft.com/en-us/download/details.aspx?id=42299)
+- [SQL Server Developer Edition](http://www.microsoftstore.com/store/msusa/en_US/pdp/SQL-Server-2014-Developer-Edition/productID.298540400)
+- [SQL Server Standard Edition](http://www.microsoft.com/en-us/server-cloud/products/sql-server-editions/sql-server-standard.aspx)
+- [SQL Server Enterprise Edition](http://www.microsoft.com/en-us/server-cloud/products/sql-server-editions/sql-server-enterprise.aspx)
 
-- **Url**: Enter a name for your website (in this example the website name is ***mycz***).
-- **Region**: Leave the default value.
-- **Database**: Select the **Create New Sql Database** option.
-- **DB Connection String Name**: Enter "Storage" (omit quotation marks).
-- **Publish from Source Control**: Checked
-- Click the arrow icon to go to page 2.
+You can also use [SQL Server Express LocalDB](https://msdn.microsoft.com/en-us/library/hh510202.aspx), which lets you use a specified file as the database, but does not provide the management tools. SQL Server Compact Edition (CE) has been deprecated in the ChronoZoom project due to the large number of syntax differences between this edition and others.
 
-### Specify Database Settings ###
+### Install SQL Server on Azure ###
 
-Fill in the fields as follows:
+There are no special requirements for ChronoZoom, so choose whichever options are appropriate for your circumstances (for example, hosting in a geographic region close to where you or your users reside).
 
-- **Server**: Select **New SQL Database server**. It's okay to select a pre-existing database if you have already created one.
-- **Login name**: Enter the user name for the database. In this example the user name is ***myDatabaseUsername***.
-- **Password**: Enter the password for the database. In this example the password is ***myDatabasePassword***.
-- Click the arrow icon to go to page 3.
+### Create and Populate a New ChronoZoom Database ###
 
-### Specify Source Control Settings ###
+1. Add a connection string called "Storage" in web.config, and point it to the newly created database. The following example connection string will create a new database called "ChronoZoom" for a named instance called "MyInstance":
 
-- **Source Control Type**: Select **GitHub**.
-- **Repository Location **: Select **Local Repository**.
-	- It is possible to set up continuous replication from GitHub here, however this example uses a local repository for simplicity. For more details about continuous replication, read [this](http://www.windowsazure.com/en-us/develop/nodejs/common-tasks/publishing-with-git/).
-- Click the arrow icon to go to page 4.
+    ```
+    <add name="Storage" connectionString="Data Source=.\MyInstance;Initial Catalog=ChronoZoom;Trusted_Connection=True" providerName="System.Data.SqlClient" />
+    ```
+    Point to 127.0.0.1 if you are not using a named instance:
+    ```
+    <add name="Storage" connectionString="Data Source=127.0.0.1;Initial Catalog=ChronoZoom;Trusted_Connection=True" providerName="System.Data.SqlClient" />
+    ```
 
-### New user name and password (for Git) ###
+    For more details about connecting to a SQL database, refer to the example connection strings in web.config, or consult [connectionstrings.com](http://www.connectionstrings.com/sql-server).
+1. When the ChronoZoom website is started and it connects to the database for the first time, it will detect that no schema exists. It will then create a new schema and populate the database with content including ChronoZoom's Cosmos ("Big History") collection from December 2014.
 
-- **Username**: Enter a user name for Git. In this example it is ***myGitUsername***.
-- **Password**: Enter a password for Git. In this example it is ***myGitPassword***.
+**Notes:**
+- You can use the following SQL query to get the physical location of all SQL database files (and log files) on your local computer:
+`SELECT name, physical_name AS current_file_location FROM sys.master_files`
+- If you are running an Azure website, you can omit the connection string from web.config, and instead place the value in Azure's website configuration panel. This is a more secure option since your connection string does not need to be checked-in.
 
-### Go to Dashboard for Web Site ###
+### Reset a ChronoZoom Database ###
 
-- Copy the Git Clone Url. It will be listed under **quick glance** in the right column, and will be something like: https://myGitUsername@mycz.scm.azurewebsites.net/mycz.git
+If you need to "reset" your database later, to zap all of its contents, you can either delete and then create a new empty database, (recommended except on Azure,) and restart ChronoZoom, or you can run the following SQL script against your Azure db: *Chronozoom.Entities\SQL\UtilityScripts\DropTablesAzure.sql*.
 
-### Add a connection to the Azure Web Site ###
+### Customizing the Featured Content Tiles ###
 
-- git remote add azure https://myGitUsername@mycz.scm.azurewebsites.net/mycz.git
+Because the newly created database will only have one of the collections that appears in the Featured Content tiles, only the first two features content tiles  will work. You can edit your web.config to point to a different list of featured items if this is the case. This is only necessary if your instance of the database is for production use. See the `FeaturedContentListLocation` appKey setting, which points to a JSON file that provides a static list of featured items.
 
-Now you can make changes to the source code.
+<sub>[return to contents](#contents)</sub>
 
-### Publish your changes to the Azure Web Site ###
-Open the Git command prompt and use the following command. You will be prompted for your Azure password.
+----------
 
-- git push --set-upstream azure master
-
-### Preview Your Site! ###
-
-Browse to http://**mycz**.azurewebsites.net/ and behold your own copy of ChronoZoom! Your site URL is listed in the **quick glance** column of the Azure dashboard. For operational management details, see [Chronozoom Operations Guide](User_ChronoZoom-Operations-Guide).
-
-## How to set up Bing search API ##
-Bing search API is used in Authoring Tool, you need to provide Windows Azure Marketplace Account Key to be able to use it.
-
-1. Login to [Windows Azure Marketplace] (https://datamarket.azure.com).
-
-1. Subscribe to [Bing search API] (https://datamarket.azure.com/dataset/bing/search).
-
-1. Go to [Account Keys] (https://datamarket.azure.com/account/keys) in [My Account] (https://datamarket.azure.com/account).
-
-1. Create a new **Account Key** and copy it.
-
-1. In **web.config** file of **Chronozoom.UI** find
-	```
-	<add key="AzureMarketplaceAccountKey" value="" />
-	```
-and paste your copied **Account Key** in **value** field.
-
-## How to document code ##
+## How to Document Code ##
 When making additions to ChronoZoom code it may be necessary to add or update triple-slash documentation comments. Documentation is currently generated for the following classes:
 
 - Chronozoom.Entities
