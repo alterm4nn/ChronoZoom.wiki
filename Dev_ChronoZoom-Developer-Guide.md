@@ -274,6 +274,8 @@ Because the newly created database will only have one of the collections that ap
 
 ----------
 
+
+
 ## How to Document Code ##
 When making additions to ChronoZoom code it may be necessary to add or update triple-slash documentation comments. Documentation is currently generated for the following classes:
 
