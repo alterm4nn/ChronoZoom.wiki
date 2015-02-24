@@ -13,6 +13,8 @@ If you are new to GitHub, we recommend reading [Learning to use GitHub for Chron
 - [Get the ChronoZoom Source Code](#get-the-chronozoom-source-code)
 - [Workflow Overview](#workflow-overview)
 - [Create Databases for Testing and Development](#create-databases-for-testing-and-development)
+- [Set up Access Control Services](#set-up-access-control-services)
+- [Set up the Bing search API](#set-up-the-bing-search-api)
 - [How to document code](#how-to-document-code)
 
 ----------
@@ -97,7 +99,7 @@ Follow these steps to set the appropriate options for Web Essentials.
 ----------
 
 ## Get the ChronoZoom Source Code ##
-This section walks through the recommended steps for
+This section walks through the recommended steps for cloning the ChronoZoom GitHub repository.
 
 1. If you have not already done so, install [Git for Windows](http://code.google.com/p/msysgit/downloads/list?q=full+installer+official+git) and sign up for [GitHub](http://github.com).
 1. The master branch is here: [https://github.com/alterm4nn/ChronoZoom](https://github.com/alterm4nn/ChronoZoom).
@@ -244,18 +246,21 @@ There are no special requirements for ChronoZoom, so choose whichever options ar
 
 ### Create and Populate a New ChronoZoom Database ###
 
-1. Add a connection string called "Storage" in web.config, and point it to the newly created database. The following example connection string will create a new database called "ChronoZoom" for a named instance called "MyInstance":
+You can create a local database for development work on your local computer. To do this, update your web.config with a connection string named "Storage", pointing to a blank SQL database named "ChronoZoom". Upon launch, ChronoZoom will create a schema and populate the database with content including ChronoZoom's Cosmos ("Big History") collection from December 2014.
+
+**TIP:** If you add the `Initial Catalog` parameter to your connection string, ChronoZoom will automatically create the database for you.
+
+- Add a connection string called "Storage" in web.config. The following example connection string will create a new database called "ChronoZoom" for a named instance called "MyInstance":
 
     ```
     <add name="Storage" connectionString="Data Source=.\MyInstance;Initial Catalog=ChronoZoom;Trusted_Connection=True" providerName="System.Data.SqlClient" />
     ```
-    Point to 127.0.0.1 if you are not using a named instance:
+    If you are not using a named instance, point to 127.0.0.1:
     ```
     <add name="Storage" connectionString="Data Source=127.0.0.1;Initial Catalog=ChronoZoom;Trusted_Connection=True" providerName="System.Data.SqlClient" />
     ```
 
     For more details about connecting to a SQL database, refer to the example connection strings in web.config, or consult [connectionstrings.com](http://www.connectionstrings.com/sql-server).
-1. When the ChronoZoom website is started and it connects to the database for the first time, it will detect that no schema exists. It will then create a new schema and populate the database with content including ChronoZoom's Cosmos ("Big History") collection from December 2014.
 
 **Notes:**
 - You can use the following SQL query to get the physical location of all SQL database files (and log files) on your local computer:
@@ -264,17 +269,156 @@ There are no special requirements for ChronoZoom, so choose whichever options ar
 
 ### Reset a ChronoZoom Database ###
 
-If you need to "reset" your database later, to zap all of its contents, you can either delete and then create a new empty database, (recommended except on Azure,) and restart ChronoZoom, or you can run the following SQL script against your Azure db: *Chronozoom.Entities\SQL\UtilityScripts\DropTablesAzure.sql*.
+If you need to "reset" your database later, to zap all of its contents, you can either delete and then create a new empty database, (recommended except on Azure,) and restart ChronoZoom, or you can run the following SQL script against your Azure database: *Chronozoom.Entities\SQL\UtilityScripts\DropTablesAzure.sql*.
 
-### Customizing the Featured Content Tiles ###
+### Customize the Featured Content Tiles ###
 
 Because the newly created database will only have one of the collections that appears in the Featured Content tiles, only the first two features content tiles  will work. You can edit your web.config to point to a different list of featured items if this is the case. This is only necessary if your instance of the database is for production use. See the `FeaturedContentListLocation` appKey setting, which points to a JSON file that provides a static list of featured items.
 
 <sub>[return to contents](#contents)</sub>
 
 ----------
+## Set up Access Control Service ##
+
+You only need to set up an Access Control Service (ACS) if users will be logging in to ChronoZoom. Logging in lets users bookmark favorites, create their own custom content, and edit edit content created by others (the content owner must explicitly [add users to the list of editors for each collection](https://github.com/alterm4nn/ChronoZoom/wiki/User_ChronoZoom-Authoring-Guide#to-manage-editors-for-a-collection)).
+
+The ACS lets users use their Microsoft, Google, and Yahoo credentials to log in to ChronoZoom. ChronoZoom does not store or have access to these credentials. Instead we hand over to the appropriate Microsoft, Google, or Yahoo site to handle the log in, and then users are redirected back to ChronoZoom, once logged in.
+
+Even if your website and database are not on Azure (for example if you are developing on a local workstation with a local database), you can still use the Azure ACS.
+
+**IMPORTANT:** You will need to [create a Microsoft Azure account](https://account.windowsazure.com/Home/Index) to use an Azure ACS (or any Azure services).
+
+### Create a new ACS ###
+
+1. Go to the Azure Management Console at https://manage.windowsazure.com/.
+1. In the lower left corner, click the **+ NEW** button.
+1. Click **APP SERVICES**, then click **ACTIVE DIRECTORY**.
+1. Click **ACCESS CONTROL**, then click **QUICK CREATE**.
+1. Enter a value for Namespace, and select the appropriate region.
+1. Click **CREATE**.
+
+    ![](images/dev_guide_azure-acs-create.png)
+1. Follow the steps in [Configure an ACS](#configure-an-acs) to add the ACS to your web.config, add identity providers, and set additional options for the ACS.
+
+### Configure an ACS ###
+
+First, follow these steps to update your web.config.
+
+1. Open web.config for editing.
+1. Search for `cz-nodelete-chronozoom-test.accesscontrol.windows.net`.
+1. Replace each occurrence with the name of your ACS. For example `cz-demo.accesscontrol.windows.net`.
+
+Next, work through the ACS configuration pages in the following order:
+- [Add identity providers](#add-identity-providers)
+- [Add rule groups](#add-rule-groups)
+- [Manage certificates and keys](#set-up-certificates-and-keys)
+- [Add relying party applications](#add-relying-party-applications)
+
+#### Add identity providers ####
+
+When you first create an ACS, the Windows Live ID provider is already set up. Follow these steps to add additional identity providers (Google and Yahoo are recommended) to the list. If you're just adding a new site's domain name to an pre-existing ACS, you can skip this section.
+
+<span style="color:red; font-weight:bold">IMPORTANT:</span> You may not be able to set up Google logins with ChronoZoom at this time. This temporary issue is because the Google API which is currently in use, has been deprecated. The ChronoZoom dev team is working on a fix. Microsoft and Yahoo logins are unaffected.
+
+1. Follow the steps in [Manage an ACS](#manage-an-acs) to open the **Access Control Service** page.
+1. In the left pane, click **Identity providers**.
+1. At the top of the screen, click **Add**.
+1. Check the radio button for the provider to add, then click **Next**.
+1. Click **Save** to save your changes.
+
+#### Add rule groups ####
+
+If you have created a new ACS, you will need to add a rule group. If you're just adding a new site's domain name to an pre-existing ACS, you can skip this section.
+
+1. If you haven't already done so, follow the steps in [Add identity providers](#add-identity-providers) to add one or more providers.
+1. Follow the steps in [Manage an ACS](#manage-an-acs) to open the **Access Control Service** page.
+1. In the left pane, click **Rule groups**.
+1. At the top of the screen, click **Add**.
+1. Pick "Add", and give your new rule group the following name: `Default Rule Group - Microsoft, Google, Yahoo`.
+1. Click **Save**.
+1. At the bottom of the main page, click **Generate**.
+1. Check all three boxes (Windows Live ID, Google, Yahoo!).
+1. Click **Generate** to generate the rules. Once rules have been generated, you will not need to customize them.
+1. Click **Save** to save your rule group.
+
+#### Certificates and keys ####
+
+Follow these steps to add the X.509 certificate GUID to web.config.
+
+1. Follow the steps in [Manage an ACS](#manage-an-acs) to open the **Access Control Service** page.
+1. In the left pane, click **Certificates and keys**.
+1. Next to the X.509 certificate, click **Service Namespace**.
+1. Under **Certificate**, copy the **Thumbprint** GUID.
+1. Open web.config and search for `thumbprint=""`.
+1. Paste the GUID into both locations.
+1. Save the changes to web.config.
+
+**NOTE:** If you have created a new ACS, the certificates and keys are already set up and should be good for one year. If this is a pre-existing ACS, it is worthwhile to check the expiration for the certificates, and renew them if they are set to expire soon. The process for doing this is outside the scope of this documentation. For further details, see [Certificates and Keys Management Guidelines](https://msdn.microsoft.com/en-us/library/azure/hh204521.aspx).
+
+#### Relying party applications ####
+
+Follow these steps to add a URL for each website that will use the ACS. Note that all associated URLs must be present, including those for local dev/test sites (for example http://localhost:4949).
+
+1. Follow the steps in [Manage an ACS](#manage-an-acs) to open the **Access Control Service** page.
+1. In the left pane, click **Relying party applications**.
+1. At the top of the **Relying party applications** page, click **Add**. The **Add Relying Party Information** page will appear.
+1. If you are adding a new relying party application, select **Enter settings manually** under **Mode**.
+1. Fill in the **Name**, **Realm**, **Return URL** and **Error URL**. Make sure your settings are identical to the following example URLs (substitute `localhost:4949` with your own domain name):
+
+    - **Name:** ChronoZoom Dev (localhost)
+    - **Realm:** http://localhost:4949/
+    - **Return URL:** http://localhost:4949/account/success
+    - **Error URL:** http://localhost:4949/?authfailed
+
+1. Set any other appropriate options (for example you could specify a longer token lifetime).
+1. Click **Save**.
+1. Repeat these steps to add other URLs to the list.
+1.
+
+#### Application integration ####
+
+Steps TBD. We're working on it! In the meantime, see [2015 Installation Guide](https://github.com/alterm4nn/ChronoZoom/blob/master/Doc/install-guide/installation.md#db).
+
+### To get the ACS endpoint URL ###
+
+1. Follow the steps in [Manage an ACS](#manage-an-acs) to open the **Access Control Service** page.
+1. In the left pane, click **Application integration**.
+1. Under **Endpoint Reference** there are several URLs. Copy the inner URL from the **Management Portal** reference:
+`xxx.accesscontrol.windows.net` where "xxx" is the namespace prefix for your ACS.
+
+### Manage an ACS ###
+
+1. Go to the Azure Management Console at https://manage.windowsazure.com/.
+1. In the left pane, click **ACTIVE DIRECTORY**.
+1. At the top of the screen, select **ACCESS CONTROL NAMESPACES**.
+1. Select the ACS you want to use, then click the **MANAGE** button at the bottom of the screen. This will open the **Access Control Service** page. Here you can configure all of the settings for the ACS.
 
 
+<sub>[return to contents](#contents)</sub>
+
+----------
+
+## Set up the Bing search API ##
+
+The Bing search API is used in the Authoring Tool. In order to use it, you need to provide a Windows Azure Marketplace Account Key.
+
+1. Login to [Windows Azure Marketplace] (https://datamarket.azure.com).
+
+1. Subscribe to [Bing search API] (https://datamarket.azure.com/dataset/bing/search).
+
+1. Go to [Account Keys] (https://datamarket.azure.com/account/keys) in [My Account] (https://datamarket.azure.com/account).
+
+1. Create a new **Account Key** and copy it.
+
+1. In **web.config** file of **Chronozoom.UI** find
+```
+<add key="AzureMarketplaceAccountKey" value="" />
+```
+and paste your copied **Account Key** in **value** field.
+
+<sub>[return to contents](#contents)</sub>
+
+----------
 
 ## How to Document Code ##
 When making additions to ChronoZoom code it may be necessary to add or update triple-slash documentation comments. Documentation is currently generated for the following classes:
