@@ -311,7 +311,7 @@ First, follow these steps to update your web.config.
 Next, work through the ACS configuration pages in the following order:
 - [Add identity providers](#add-identity-providers)
 - [Add rule groups](#add-rule-groups)
-- [Manage certificates and keys](#set-up-certificates-and-keys)
+- [Add certificate thumbprint](#add-certificate-thumbprint)
 - [Add relying party applications](#add-relying-party-applications)
 
 #### Add identity providers ####
@@ -341,7 +341,7 @@ If you have created a new ACS, you will need to add a rule group. If you're just
 1. Click **Generate** to generate the rules. Once rules have been generated, you will not need to customize them.
 1. Click **Save** to save your rule group.
 
-#### Certificates and keys ####
+#### Add certificate thumbprint ####
 
 Follow these steps to add the X.509 certificate GUID to web.config.
 
@@ -355,7 +355,7 @@ Follow these steps to add the X.509 certificate GUID to web.config.
 
 **NOTE:** If you have created a new ACS, the certificates and keys are already set up and should be good for one year. If this is a pre-existing ACS, it is worthwhile to check the expiration for the certificates, and renew them if they are set to expire soon. The process for doing this is outside the scope of this documentation. For further details, see [Certificates and Keys Management Guidelines](https://msdn.microsoft.com/en-us/library/azure/hh204521.aspx).
 
-#### Relying party applications ####
+#### Add relying party applications ####
 
 Follow these steps to add a URL for each website that will use the ACS. Note that all associated URLs must be present, including those for local dev/test sites (for example http://localhost:4949).
 
@@ -370,14 +370,56 @@ Follow these steps to add a URL for each website that will use the ACS. Note tha
     - **Return URL:** http://localhost:4949/account/success
     - **Error URL:** http://localhost:4949/?authfailed
 
+1. Copy the **Realm** URL to the clipboard.
 1. Set any other appropriate options (for example you could specify a longer token lifetime).
 1. Click **Save**.
+1. Add the **Realm** URL to the `audienceUris` list in web.config. For example:
+
+    ```
+    <audienceUris>
+        <add value="http://www.chronozoom.com/"  />
+        <add value="http://test.chronozoom.com/" />
+        <add value="http://localhost:4949/"      />
+    </audienceUris>
+    ```
+1. Save your changes to web.config.
 1. Repeat these steps to add other URLs to the list.
-1.
 
 #### Application integration ####
 
-Steps TBD. We're working on it! In the meantime, see [2015 Installation Guide](https://github.com/alterm4nn/ChronoZoom/blob/master/Doc/install-guide/installation.md#db).
+Follow these steps to get the connection strings for your relying party applications, and add them to web.config. Prior to taking these steps you will need to take the steps to [add relying party applications](#add-relying-party-applications).
+
+1. Follow the steps in [Manage an ACS](#manage-an-acs) to open the **Access Control Service** page.
+1. In the left pane, click **Application integration**.
+1. Click **Login Pages**.
+1. Select a relying party application from the list.
+1. Click the **Download Example Login Page** button and save the file to your computer.
+1. Open the file using Google Chrome (IE will not work for this part). The page will look something like this:
+
+    ![](images/dev_guide_example-login-page.png)
+
+    **IMPORTANT:** You don't need to actually log in!
+
+1. Press F12 to open Chrome Developer Tools.
+1. Click **Sources**.
+1. Expand the `xxx.accesscontrol.windows.net` node until you see `IdentityProviders.js`.
+
+    ![](images/dev_guide_identity-providers-js.png)
+
+1. Click `IdentityProviders.js` to view the file (the URL cannot be opened directly).
+1. Copy the contents of `IdentityProviders.js` to your clipboard. It will be in the form of a compressed JSON string.
+1. Format the JSON so that it is readable. You can use an online tool such as [JSON Formatter and Validator](http://jsonformatter.curiousconcept.com/), or [Notepad++](http://notepad-plus-plus.org/) in conjunction with the JSON Viewer plugin (add it using the Notepad++ plugin manager). Of course you are free to use any tool you like to do this.
+1. Open your web.config file.
+1. For each provider, copy the `LoginUrl` value and paste it into the appropriate `SignInUrl*` value in web.config. For example:
+
+    ```
+    <add key="SignInUrlMicrosoft" value=""/>
+    <add key="SignInUrlGoogle" value=""/>
+    <add key="SignInUrlYahoo" value=""/>
+    ```
+1. If you get build errors, you may need to edit the string values to escape characters (for example, replace occurrences of `&` with `&amp;`).
+
+**NOTE:** For improved security, if the web.config file is for an Azure-hosted site, you do not need to save any appSettings keys in web.config. Instead, enter them into the website's Azure control panel where they will override settings keys in web.config.
 
 ### To get the ACS endpoint URL ###
 
@@ -398,9 +440,98 @@ Steps TBD. We're working on it! In the meantime, see [2015 Installation Guide](h
 
 ----------
 
+## Configure an Azure web server ##
+
+This section describes the importance of testing your changes on an Azure website, and describes how to set various options.
+
+### Why developers should test changes on Azure ###
+
+During development, it is most convenient to use Visual Studio's web server to preview client-side changes. There is no reliance on remote publishing (a slow process), and you can quickly see the results of your changes by refreshing your browser. However, it is critical to test your changes on an Azure website prior to making a pull request. There are a number of potential issues that will only come to light while running on an Azure website. For example, the following C# code will prevent the successful publication of your website on Azure, since the name of the parameter in the triple-slash comment does not match the actual parameter name in the code:
+
+```
+/// <param name="collection">missing parameter indicates current collection</param>
+public string GetTours(Guid collectionId)
+```
+This issue does not occur when publishing to a local IIS server. The only way to find it is to test on Azure. Any code that you submit must be runnable on Azure, since www.chronozoom.com runs on Azure, as do other versions of ChronoZoom at universities and museums.
+
+### A note about publishing from GitHub ##
+
+Azure has a wonderful option to directly publish from GitHub, which can conveniently monitor for check-in changes. You can then set your database connection strings and app keys in Azure's website management panel (this keeps them from being published on GitHub, since ChronoZoom forks are publicly readable).
+
+<span style="color:red; font-weight:bold">If your website uses Access Control Service to enable user sign-in, you will NOT be able to publish from GitHub. This is because of the additional web.config settings required by ACS.</span>
+
+### Connection Strings and AppKeys ###
+
+The settings for connection strings and application keys are found in web.config, but if you are running an Azure website these settings can be entered in the site's management console. Some example connection strings are shown in web.config as comments. For further information, consult www.connectionstrings.com.
+
+The key configurable AppKeys can be changed as follows:
+
+#### FeaturedContentListLocation ####
+
+Default value: `"/featured/featured.json"`
+
+If you are making ChronoZoom available to users on a site other than www.chronozoom.com, you will need to change this to point to a different JSON file containing a list of the featured items for your website. You can use the existing default list as an example of how to structure your JSON file.
+
+#### UseMergedJavaScriptFiles ####
+
+Sets whether custom JavaScript is loaded in the client as individual files, or combined into one large file. For development, the former is preferable, making it easier to find code. For production (and therefore test as well) the latter is preferable as it is faster to load the code as a single file.
+
+#### UseMinifiedJavaScriptFiles ####
+
+Sets whether custom JavaScript is minified in the client. Since minified JavaScript loads faster it is preferred for production and testing. Non-minified JavaScript is easier to read, so it is suitable for development.
+
+#### FederationMetadataLocation ####
+
+Only required if users will log in to your site. Please see [Set up Access Control Services](#set-up-access-control-services) for configuration details.
+
+#### SignInUrlMicrosoft ####
+
+Only required if users will log in to your site. Please see [Set up Access Control Services](#set-up-access-control-services) for configuration details.
+
+#### SignInUrlGoogle ####
+
+Only required if users will log in to your site. Please see [Set up Access Control Services](#set-up-access-control-services) for configuration details.
+
+#### SignInUrlYahoo ####
+
+Only required if users will log in to your site. Please see [Set up Access Control Services](#set-up-access-control-services) for configuration details.
+
+#### AzureMarketplaceAccountKey ####
+
+Only required if users will log in to your site. Please see [Set up the Bing Search API](#set-up-the-bing-search-api) for details.
+
+#### OneDriveClientID ####
+
+Only required if users will log in to your site. Please see [Set up Access Control Services](#set-up-access-control-services) for configuration details.
+
+When logged in ChronoZoom users add content, they have the option of using their OneDrive account to select media content. In order to use OneDrive in ChronoZoom, you will need to [register your website application](https://msdn.microsoft.com/en-us/library/dn659751.aspx). Note that each domain needs to have its own registration.
+
+#### AnalyticsServiceId ####
+
+If you have a Google Analytics account set up for your ChronoZoom website, you can enter the ID here. This should only be done for production sites, never for development or test sites. Azure also offers [usage analytics](http://azure.microsoft.com/en-us/documentation/articles/insights-usage-analytics/).
+
+#### Airbrake Keys ####
+
+If you have a [paid Airbrake account](https://airbrake.io/pages/home/), then you can set up keys to log errors in JavaScript or C#.
+
+- To track C# errors, set `Airbrake.TrackServer` to **True**.
+- To track JavaScript errors, set `Airbrake.TrackClient` to **True**.
+
+If you do not have an Airbrake account or do not want to use the feature, set both of these keys to **False**.
+
+To identify which environment is reporting an error, set `Airbrake.Environment` to an appropriate value (for example "production").
+
+####  ####
+
+####  ####
+
+<sub>[return to contents](#contents)</sub>
+
+----------
+
 ## Set up the Bing search API ##
 
-The Bing search API is used in the Authoring Tool. In order to use it, you need to provide a Windows Azure Marketplace Account Key.
+When logged in ChronoZoom users add content, they have the option of using Bing to perform a search for an image. In order to use the Bing Search API, you'll need an Azure Marketplace Account Key. This is free for up to 5,000 searches per month. In order to use the Bing Search API, you need to provide a Windows Azure Marketplace Account Key.
 
 1. Login to [Windows Azure Marketplace] (https://datamarket.azure.com).
 
@@ -415,6 +546,8 @@ The Bing search API is used in the Authoring Tool. In order to use it, you need 
 <add key="AzureMarketplaceAccountKey" value="" />
 ```
 and paste your copied **Account Key** in **value** field.
+
+**IMPORTANT:** Never share the default key. Instead, create a new one for use with ChronoZoom. If your key is compromized, delete it and create a new one. To keep your keys secret, DO NOT check in web.config edits!
 
 <sub>[return to contents](#contents)</sub>
 
