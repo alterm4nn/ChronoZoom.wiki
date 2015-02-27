@@ -515,7 +515,7 @@ Open the Git command prompt and use the following command. You will be prompted 
 **NOTES:**
 - This process copies a large number of files, so be patient. Do not attempt to view the website until all of the files have been copied.
 - If you receive the following error: `Unable to rewind rpc post data - try increasing http.postBuffer`, use the following command to increase Git's buffer size:
-    
+
     ```
     git config http.postBuffer 210000000
     ```
@@ -523,6 +523,13 @@ Open the Git command prompt and use the following command. You will be prompted 
 ### Preview Your Site! ###
 
 Browse to http://**mycz**.azurewebsites.net/ (substitute "mycz" with the name of your site) and behold your own copy of ChronoZoom! Your site URL is listed in the **quick glance** column of the Azure dashboard. For operational management details, see [Chronozoom Operations Guide](User_ChronoZoom-Operations-Guide).
+
+**NOTES:** If you get runtime errors (for example "Could not load file or assembly 'System.Web.Mvc' or one of its dependencies."), try the following:
+1. Open the ChronoZoom project in Visual Studio.
+1. Click **Tools**, **NuGet Package Manager**, then select **Manage NuGet Packages for Solution...**.
+1. Reinstall the missing package(s) (**Microsoft ASP.NET MVC** in this example).
+1. If there are any other missing NuGet packages, install those as well (the NuGet Package Manager will display an error message to inform you if any packages are missing).
+1. Save your changes, rebuild the solution, and push the project to Azure.
 
 <sub>[return to contents](#contents)</sub>
 
