@@ -464,7 +464,7 @@ Azure has a wonderful option to directly publish from GitHub, which can convenie
 
 The settings for connection strings and application keys are found in web.config, but if you are running an Azure website these settings can be entered in the site's management console. Some example connection strings are shown in web.config as comments. For further information, consult www.connectionstrings.com.
 
-The key configurable AppKeys can be changed as follows:
+The key configurable AppKeys are:
 
 #### FeaturedContentListLocation ####
 
@@ -521,9 +521,16 @@ If you do not have an Airbrake account or do not want to use the feature, set bo
 
 To identify which environment is reporting an error, set `Airbrake.Environment` to an appropriate value (for example "production").
 
-####  ####
+#### SearchEngineIndexing ####
 
-####  ####
+Sets whether search engines such as Bing or Google should index your site's contents. Set this to **True** for only production systems.
+
+#### Possibly Defunct AppKeys ####
+
+It appears that the following are no longer used and can likely be removed from the project:
+
+- ClientValidationEnabled
+- UnobtrusiveJavaScriptEnabled
 
 <sub>[return to contents](#contents)</sub>
 
