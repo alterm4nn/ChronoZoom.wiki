@@ -442,24 +442,38 @@ Follow these steps to get the connection strings for your relying party applicat
 ----------
 
 ## Deploy ChronoZoom to Azure ##
-To test your changes, you will need to deploy ChronoZoom to Azure.
+### Why developers should test changes on Azure ###
+
+During development, it is most convenient to use Visual Studio's web server to preview client-side changes. There is no reliance on remote publishing (a slow process), and you can quickly see the results of your changes by refreshing your browser. However, it is critical to test your changes on an Azure website prior to making a pull request. There are a number of potential issues that will only come to light while running on an Azure website. For example, the following C# code will prevent the successful publication of your website on Azure, since the name of the parameter in the triple-slash comment does not match the actual parameter name in the code:
+
+```
+/// <param name="collection">missing parameter indicates current collection</param>
+public string GetTours(Guid collectionId)
+```
+This issue does not occur when publishing to a local IIS server. The only way to find it is to test on Azure. Any code that you submit must be runnable on Azure, since www.chronozoom.com runs on Azure, as do other versions of ChronoZoom at universities and museums.
+
+### A note about publishing from GitHub ##
+
+Azure has a wonderful option to directly publish from GitHub, which can conveniently monitor for check-in changes. You can then set your database connection strings and app keys in Azure's website management panel (this keeps them from being published on GitHub, since ChronoZoom forks are publicly readable).
+
+<span style="color:red; font-weight:bold">If your website uses Access Control Service to enable user sign-in, you will NOT be able to publish from GitHub. This is because of the additional web.config settings required by ACS.</span>
 
 ### Add a New Website ###
 
-Login to [Azure Management Portal](https://manage.windowsazure.com).
+Follow these instructions to create a new Azure website.
 
-At the bottom of the page, click the **+ NEW** bar and select the following options:
+1. Login to [Azure Management Portal](https://manage.windowsazure.com).
 
-**Compute** -> **Web Site** -> **Custom Create**
+1. At the bottom of the page, click the **+ NEW** bar and select the following options: **Compute** -> **Web Site** -> **Custom Create**
 
-In the **Create Web Site** dialog, fill in the fields as follows:
+1. In the **Create Web Site** dialog, fill in the fields as follows:
 
-- **Url**: Enter a name for your website (in this example the website name is ***mycz***).
-- **Region**: Leave the default value.
-- **Database**: Select the **Create New Sql Database** option.
-- **DB Connection String Name**: Enter "Storage" (omit quotation marks).
-- **Publish from Source Control**: Checked
-- Click the arrow icon to go to page 2.
+    - **Url**: Enter a name for your website (in this example the website name is ***mycz***).
+    - **Region**: Leave the default value.
+    - **Database**: Select the **Create New Sql Database** option.
+    - **DB Connection String Name**: Enter "Storage" (omit quotation marks).
+    - **Publish from Source Control**: Checked
+    - Click the arrow icon to go to page 2.
 
 ### Specify Database Settings ###
 
@@ -507,23 +521,7 @@ Browse to http://**mycz**.azurewebsites.net/ and behold your own copy of ChronoZ
 
 ## Configure an Azure web server ##
 
-This section describes the importance of testing your changes on an Azure website, and describes how to set various options.
-
-### Why developers should test changes on Azure ###
-
-During development, it is most convenient to use Visual Studio's web server to preview client-side changes. There is no reliance on remote publishing (a slow process), and you can quickly see the results of your changes by refreshing your browser. However, it is critical to test your changes on an Azure website prior to making a pull request. There are a number of potential issues that will only come to light while running on an Azure website. For example, the following C# code will prevent the successful publication of your website on Azure, since the name of the parameter in the triple-slash comment does not match the actual parameter name in the code:
-
-```
-/// <param name="collection">missing parameter indicates current collection</param>
-public string GetTours(Guid collectionId)
-```
-This issue does not occur when publishing to a local IIS server. The only way to find it is to test on Azure. Any code that you submit must be runnable on Azure, since www.chronozoom.com runs on Azure, as do other versions of ChronoZoom at universities and museums.
-
-### A note about publishing from GitHub ##
-
-Azure has a wonderful option to directly publish from GitHub, which can conveniently monitor for check-in changes. You can then set your database connection strings and app keys in Azure's website management panel (this keeps them from being published on GitHub, since ChronoZoom forks are publicly readable).
-
-<span style="color:red; font-weight:bold">If your website uses Access Control Service to enable user sign-in, you will NOT be able to publish from GitHub. This is because of the additional web.config settings required by ACS.</span>
+This section describes connection strings and AppKeys you should be aware of when configuring an Azure web server.
 
 ### Connection Strings and AppKeys ###
 
