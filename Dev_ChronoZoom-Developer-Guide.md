@@ -14,6 +14,7 @@ If you are new to GitHub, we recommend reading [Learning to use GitHub for Chron
 - [Workflow Overview](#workflow-overview)
 - [Create Databases for Testing and Development](#create-databases-for-testing-and-development)
 - [Set up Access Control Services](#set-up-access-control-services)
+- [Deploy ChronoZoom to Azure](#deploy-chronozoom-to-azure)
 - [Set up the Bing search API](#set-up-the-bing-search-api)
 - [How to document code](#how-to-document-code)
 
@@ -435,6 +436,70 @@ Follow these steps to get the connection strings for your relying party applicat
 1. At the top of the screen, select **ACCESS CONTROL NAMESPACES**.
 1. Select the ACS you want to use, then click the **MANAGE** button at the bottom of the screen. This will open the **Access Control Service** page. Here you can configure all of the settings for the ACS.
 
+
+<sub>[return to contents](#contents)</sub>
+
+----------
+
+## Deploy ChronoZoom to Azure ##
+To test your changes, you will need to deploy ChronoZoom to Azure.
+
+### Add a New Website ###
+
+Login to [Azure Management Portal](https://manage.windowsazure.com).
+
+At the bottom of the page, click the **+ NEW** bar and select the following options:
+
+**Compute** -> **Web Site** -> **Custom Create**
+
+In the **Create Web Site** dialog, fill in the fields as follows:
+
+- **Url**: Enter a name for your website (in this example the website name is ***mycz***).
+- **Region**: Leave the default value.
+- **Database**: Select the **Create New Sql Database** option.
+- **DB Connection String Name**: Enter "Storage" (omit quotation marks).
+- **Publish from Source Control**: Checked
+- Click the arrow icon to go to page 2.
+
+### Specify Database Settings ###
+
+Fill in the fields as follows:
+
+- **Server**: Select **New SQL Database server**. It's okay to select a pre-existing database if you have already created one.
+- **Login name**: Enter the user name for the database. In this example the user name is ***myDatabaseUsername***.
+- **Password**: Enter the password for the database. In this example the password is ***myDatabasePassword***.
+- Click the arrow icon to go to page 3.
+
+### Specify Source Control Settings ###
+
+- **Source Control Type**: Select **GitHub**.
+- **Repository Location **: Select **Local Repository**.
+- It is possible to set up continuous replication from GitHub here, however this example uses a local repository for simplicity. For more details about continuous replication, read [this](http://www.windowsazure.com/en-us/develop/nodejs/common-tasks/publishing-with-git/).
+- Click the arrow icon to go to page 4.
+
+### New user name and password (for Git) ###
+
+- **Username**: Enter a user name for Git. In this example it is ***myGitUsername***.
+- **Password**: Enter a password for Git. In this example it is ***myGitPassword***.
+
+### Go to Dashboard for Web Site ###
+
+- Copy the Git Clone Url. It will be listed under **quick glance** in the right column, and will be something like: https://myGitUsername@mycz.scm.azurewebsites.net/mycz.git
+
+### Add a connection to the Azure Web Site ###
+
+- git remote add azure https://myGitUsername@mycz.scm.azurewebsites.net/mycz.git
+
+Now you can make changes to the source code.
+
+### Publish your changes to the Azure Web Site ###
+Open the Git command prompt and use the following command. You will be prompted for your Azure password.
+
+- git push --set-upstream azure master
+
+### Preview Your Site! ###
+
+Browse to http://**mycz**.azurewebsites.net/ and behold your own copy of ChronoZoom! Your site URL is listed in the **quick glance** column of the Azure dashboard. For operational management details, see [Chronozoom Operations Guide](User_ChronoZoom-Operations-Guide).
 
 <sub>[return to contents](#contents)</sub>
 
