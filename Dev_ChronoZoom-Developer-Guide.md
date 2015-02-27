@@ -479,6 +479,7 @@ Follow these instructions to create a new Azure website.
 
 Fill in the fields as follows:
 
+- **Name**: Enter "ChronoZoom" (omit the quotes).
 - **Server**: Select **New SQL Database server**. It's okay to select a pre-existing database if you have already created one.
 - **Login name**: Enter the user name for the database. In this example the user name is ***myDatabaseUsername***.
 - **Password**: Enter the password for the database. In this example the password is ***myDatabasePassword***.
@@ -498,11 +499,11 @@ Fill in the fields as follows:
 
 ### Go to Dashboard for Web Site ###
 
-- Copy the Git Clone Url. It will be listed under **quick glance** in the right column, and will be something like: https://myGitUsername@mycz.scm.azurewebsites.net/mycz.git
+- Copy the Git Clone Url. Click **CONFIGURE** and scroll down to **GIT URL** under the **deployments** section. It will look something like: https://myGitUsername@mycz.scm.azurewebsites.net/mycz.git
 
 ### Add a connection to the Azure Web Site ###
 
-- git remote add azure https://myGitUsername@mycz.scm.azurewebsites.net/mycz.git
+- git remote add azure https://myGitUsername@mycz.scm.azurewebsites.net:443/mycz.git
 
 Now you can make changes to the source code.
 
@@ -511,9 +512,17 @@ Open the Git command prompt and use the following command. You will be prompted 
 
 - git push --set-upstream azure master
 
+**NOTES:**
+- This process copies a large number of files, so be patient. Do not attempt to view the website until all of the files have been copied.
+- If you receive the following error: `Unable to rewind rpc post data - try increasing http.postBuffer`, use the following command to increase Git's buffer size:
+    
+    ```
+    git config http.postBuffer 210000000
+    ```
+
 ### Preview Your Site! ###
 
-Browse to http://**mycz**.azurewebsites.net/ and behold your own copy of ChronoZoom! Your site URL is listed in the **quick glance** column of the Azure dashboard. For operational management details, see [Chronozoom Operations Guide](User_ChronoZoom-Operations-Guide).
+Browse to http://**mycz**.azurewebsites.net/ (substitute "mycz" with the name of your site) and behold your own copy of ChronoZoom! Your site URL is listed in the **quick glance** column of the Azure dashboard. For operational management details, see [Chronozoom Operations Guide](User_ChronoZoom-Operations-Guide).
 
 <sub>[return to contents](#contents)</sub>
 
