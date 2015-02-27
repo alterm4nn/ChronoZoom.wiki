@@ -525,6 +525,7 @@ Open the Git command prompt and use the following command. You will be prompted 
 Browse to http://**mycz**.azurewebsites.net/ (substitute "mycz" with the name of your site) and behold your own copy of ChronoZoom! Your site URL is listed in the **quick glance** column of the Azure dashboard. For operational management details, see [Chronozoom Operations Guide](User_ChronoZoom-Operations-Guide).
 
 **NOTES:** If you get runtime errors (for example "Could not load file or assembly 'System.Web.Mvc' or one of its dependencies."), try the following:
+
 1. Open the ChronoZoom project in Visual Studio.
 1. Click **Tools**, **NuGet Package Manager**, then select **Manage NuGet Packages for Solution...**.
 1. Reinstall the missing package(s) (**Microsoft ASP.NET MVC** in this example).
