@@ -55,6 +55,7 @@ Service to manage log-ins from Microsoft, Google or Yahoo accounts.
 - [Visual Studio 2012 or 2013](http://www.microsoft.com/visualstudio/eng/products/visual-studio-overview) or [Visual Studio Express for Web](http://www.microsoft.com/visualstudio/eng/products/visual-studio-express-for-web)
 - If you are using Visual Studio 2012:
     - [Visual Studio 2012 Update 4](http://www.microsoft.com/en-us/download/details.aspx?id=39305)
+    - [ASP.NET MVC 4](http://www.asp.net/mvc/mvc4)
     - [Web Essentials 2012](http://visualstudiogallery.msdn.microsoft.com/07d54d12-7133-4e15-becb-6f451ea3bea6). **Notes:** This now requires ASP.NET and Web Tools 2012.2. If you save a LESS file that's imported in the main cz.less, you also need to make a fake edit to cs.less and save that (just add and remove a space). This version of Web Essentials doesn't seem to chain recompilation of the parent when child import files are changed.
 - [.NET 4](http://www.microsoft.com/en-us/download/details.aspx?id=17851) or [.NET 4.5](http://www.microsoft.com/en-us/download/details.aspx?id=30653)
     If you've installed .NET v4 rather than .NET v4.5 you may also need to
@@ -409,7 +410,7 @@ Follow these steps to get the connection strings for your relying party applicat
 
 1. Click `IdentityProviders.js` to view the file (the URL cannot be opened directly).
 1. Copy the contents of `IdentityProviders.js` to your clipboard. It will be in the form of a compressed JSON string.
-1. Format the JSON so that it is readable. You can use an online tool such as [JSON Formatter and Validator](http://jsonformatter.curiousconcept.com/), or [Notepad++](http://notepad-plus-plus.org/) in conjunction with the JSON Viewer plugin (add it using the Notepad++ plugin manager). Of course you are free to use any tool you like to do this.
+1. Format the JSON so that it is readable. You can use an online tool such as [JSON Formatter and Validator](http://jsonformatter.curiousconcept.com/), or  [JSONLint](http://jsonlint.com/). Alternatively you could use a tool such as [Notepad++](http://notepad-plus-plus.org/) in conjunction with the JSON Viewer plugin (add it using the Notepad++ plugin manager). Of course you are free to use any tool you like to do this.
 1. Open your web.config file.
 1. For each provider, copy the `LoginUrl` value and paste it into the appropriate `SignInUrl*` value in web.config. For example:
 
