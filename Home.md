@@ -29,6 +29,7 @@
 - [ChronoZoom REST API Reference](ChronoZoom_REST-API)
 - [ChronoZoom REST API Tool](https://github.com/alterm4nn/ChronoZoom/tree/master/Doc/tools)
 - [Learning to use GitHub](Dev_Learning-to-use-GitHub)
+- [API Documentation Tool](Dev_Using_API_Conversion_Tool)
 
 #### Testing ChronoZoom Code
 - [Test Process](Test_Process)
